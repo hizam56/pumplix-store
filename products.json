@@ -1,6 +1,22 @@
 {
  "org": [
   {
+   "asin": "B08KXKVT4K",
+   "title": "Clear Drawer Organizer Bins, 25 Pack",
+   "blurb": "Clear plastic drawer organizers with non-slip pads in several sizes for vanity, desk or junk drawers.",
+   "price": "",
+   "img": "images/org-B08KXKVT4K.jpg",
+   "alt": "Overhead view of a drawer neatly divided with clear plastic organizer bins of different sizes."
+  },
+  {
+   "asin": "B0BTHHD2J6",
+   "title": "White 9-Tier Stackable Shoe Rack Organizer",
+   "blurb": "A white tiered shoe organizer that holds up to 36 pairs and gets the shoe pile off the entryway floor.",
+   "price": "",
+   "img": "images/org-B0BTHHD2J6.jpg",
+   "alt": "A tall white stackable shoe organizer holding pairs of shoes in an entryway."
+  },
+  {
    "asin": "B0FG6MR8HJ",
    "title": "Over the Door Shoe Organizer 10 Tier",
    "blurb": "Ten tiers, no tools needed",
@@ -1724,6 +1740,70 @@
   }
  ],
  "cozy": [
+  {
+   "asin": "B0BZR6YBHK",
+   "title": "Heated Throw Blanket with Preheat, Grey 50x60",
+   "blurb": "A flannel and sherpa electric throw with a preheat function, a cozy gift idea for anyone who loves a warm couch.",
+   "price": "",
+   "img": "images/cozy-B0BZR6YBHK.jpg",
+   "alt": "A person at a wooden desk wrapped in a grey ribbed flannel heated throw with a cream sherpa collar."
+  },
+  {
+   "asin": "B0F5N7S36V",
+   "title": "Taupe Bubble Faux Fur Throw Blanket 50x60",
+   "blurb": "A tie-dye taupe bubble faux fur throw with a puffy cloud texture for a cozy couch corner.",
+   "price": "",
+   "img": "images/cozy-B0F5N7S36V.jpg",
+   "alt": "A tie-dye taupe bubble faux fur throw with a puffy texture draped over a warm sofa."
+  },
+  {
+   "asin": "B0BPLB81LX",
+   "title": "Off-White Fleece Throw Blanket for Couch 50x60",
+   "blurb": "A soft off-white fleece throw sized for movie-night couches. A simple, giftable Christmas living room layer.",
+   "price": "",
+   "img": "images/cozy-B0BPLB81LX.jpg",
+   "alt": "An off-white plush fleece throw loosely draped over an oatmeal sofa near softly lit Christmas tree lights."
+  },
+  {
+   "asin": "B0GFY232T4",
+   "title": "Sandalwood Oversized Knit Throw with Fringe 50x70",
+   "blurb": "An oversized 50 by 70 inch knit throw in warm sandalwood with fringe ends, nice layered across a bed or chair.",
+   "price": "",
+   "img": "images/cozy-B0GFY232T4.jpg",
+   "alt": "A sandalwood brown oversized knit throw with fringe layered across cream bedding."
+  },
+  {
+   "asin": "B0D9VDW7N8",
+   "title": "Cream Bubble Faux Fur Throw Blanket 50x60",
+   "blurb": "An ultra-soft cream bubble faux fur throw with a plush cloud-like texture for winter nights on the couch.",
+   "price": "",
+   "img": "images/cozy-B0D9VDW7N8.jpg",
+   "alt": "A cream-white bubble textured faux fur throw blanket draped over a neutral sofa."
+  },
+  {
+   "asin": "B00NA83RYU",
+   "title": "Red Plaid Sherpa Throw Blanket 50x60",
+   "blurb": "A cabin-style red and cream plaid throw with a thick sherpa reverse, a good match for holiday living rooms.",
+   "price": "",
+   "img": "images/cozy-B00NA83RYU.jpg",
+   "alt": "A rust, cream and brown plaid throw with an ivory sherpa reverse draped on a cream sofa near a Christmas tree."
+  },
+  {
+   "asin": "B0BPLFGJ3B",
+   "title": "Sage Green Checkered Fleece Throw 50x60",
+   "blurb": "A plush sage green checkered fleece throw in a 50 by 60 inch size, an easy layer for the sofa and a nice gift pick.",
+   "price": "",
+   "img": "images/cozy-B0BPLFGJ3B.jpg",
+   "alt": "A plush sage green checkered fleece throw draped over a cream sofa next to a wrapped gift."
+  },
+  {
+   "asin": "B09VF42NMW",
+   "title": "Chunky Knit Throw Blanket Sage Green",
+   "blurb": "A chunky knit throw in sage green that adds texture to a couch or reading chair. A cozy living room refresh in one piece.",
+   "price": "",
+   "img": "images/cozy-B09VF42NMW.jpg",
+   "alt": "A sage green chunky knit throw blanket draped over a cream armchair beside a candle and books."
+  },
   {
    "asin": "B0CSFJR66V",
    "title": "Ribbed Fleece Throw Blanket Cream",
