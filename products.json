@@ -513,6 +513,22 @@
  ],
  "fit": [
   {
+   "asin": "B0CFYCFXWF",
+   "title": "Workout Journal and Fitness Planner",
+   "blurb": "A spiral-bound workout log book with an elastic closure for tracking sets, reps and sessions. A simple start for New Year home workout goals.",
+   "price": "",
+   "img": "images/fit-B0CFYCFXWF.jpg",
+   "alt": "A black spiral-bound workout journal with a barbell graphic and an elastic band closure on a cream background."
+  },
+  {
+   "asin": "B0CT3WX2ZX",
+   "title": "Stretchy Workout Headbands for Women, 8 Pack",
+   "blurb": "Eight stretchy cloth headbands in black, white, grey and brown that keep hair back during home workouts, yoga or a skincare routine.",
+   "price": "",
+   "img": "images/fit-B0CT3WX2ZX.jpg",
+   "alt": "Eight stretchy cloth headbands in black, white, heather grey and brown fanned out on a cream background."
+  },
+  {
    "asin": "B0FJFKRQ8B",
    "title": "Pull Up Assistance Bands Set of 5",
    "blurb": "Long loop bands for home workouts",
@@ -2402,6 +2418,46 @@
   }
  ],
  "self": [
+  {
+   "asin": "B07G24D3GS",
+   "title": "2 Liter Hot Water Bottle with Knit Cover",
+   "blurb": "A 2 liter hot water bottle in a soft cable-knit cover. A cozy self-care gift for her for cold winter nights in bed.",
+   "price": "",
+   "img": "images/self-B07G24D3GS.jpg",
+   "alt": "A blush pink cable-knit covered hot water bottle on cream linen bedding beside a book and a chunky knit throw."
+  },
+  {
+   "asin": "B0C7VYZHYM",
+   "title": "Fuzzy Memory Foam Slippers for Women",
+   "blurb": "Knit slip-on slippers with a faux fur cuff and a cushioned memory foam footbed. A cozy gift for mom or anyone who lives in slippers all winter.",
+   "price": "",
+   "img": "images/self-B0C7VYZHYM.jpg",
+   "alt": "A pair of taupe knit slippers with cream faux fur trim and fuzzy footbeds on a cream background."
+  },
+  {
+   "asin": "B0FKN8P33Q",
+   "title": "Fuzzy Socks with Grips for Women, 5 Pairs",
+   "blurb": "Five pairs of plush fuzzy crew socks in soft colors with non-slip grip pads on the soles. An easy stocking stuffer for her.",
+   "price": "",
+   "img": "images/self-B0FKN8P33Q.jpg",
+   "alt": "Five fuzzy crew socks in grey, coral, mint, lavender and blue with cream cuffs and white grip pads on the soles."
+  },
+  {
+   "asin": "B0FCBBK3L8",
+   "title": "Genuine Suede Plush-Lined Mini Boot Slippers",
+   "blurb": "Chestnut suede mini-boot house slippers with a plush lining and a zigzag knit collar. A cozy gift for her for winter mornings at home.",
+   "price": "",
+   "img": "images/self-B0FCBBK3L8.jpg",
+   "alt": "A pair of chestnut suede mini-boot slippers with cream plush lining and a zigzag knit collar, worn with cream socks in a holiday living room."
+  },
+  {
+   "asin": "B07KWH57X6",
+   "title": "25 Momme Mulberry Silk Pillowcase, Standard Size",
+   "blurb": "A smooth 25 momme mulberry silk pillowcase in a standard size. An elegant self-care gift for her and an easy bedroom upgrade.",
+   "price": "",
+   "img": "images/self-B07KWH57X6.jpg",
+   "alt": "A champagne silk pillowcase on a white bed beside a small cream gift box with a eucalyptus sprig."
+  },
   {
    "asin": "B0FSQVBQDC",
    "title": "3D Sleep Mask for Men and Women",
