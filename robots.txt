@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://hizam56.github.io/pumplix-store/sitemap.xml
