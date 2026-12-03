@@ -1,0 +1,701 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Pumplix | Cozy Home, Self-Care &amp; Gift Ideas</title>
+  <meta name="description" content="Hand-picked cozy home, organization, self-care and gift finds. As an Amazon Associate I earn from qualifying purchases.">
+  <style>
+    :root { --cream:#f6f1e4; --card:#fffdf6; --green:#2f4a38; --sage:#7d9a80; --line:#ddd3bb; }
+    * { box-sizing: border-box; }
+    body { margin:0; background:var(--cream); color:var(--green); font-family:Georgia,'Times New Roman',serif; line-height:1.5; }
+    a { color:inherit; }
+    .px-top { background:var(--green); color:#f6f1e4; text-align:center; font-size:13px; padding:8px 12px; font-family:system-ui,sans-serif; }
+    .px-head { display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:12px; padding:16px 5vw; border-bottom:1px solid var(--line); background:var(--card); }
+    .px-brand { display:flex; align-items:center; gap:12px; text-decoration:none; }
+    .px-logo { width:44px; height:44px; border-radius:50%; background:var(--green); color:#f6f1e4; display:grid; place-items:center; font-size:24px; font-style:italic; }
+    .px-brand b { font-size:20px; display:block; }
+    .px-brand small { font-size:12px; font-family:system-ui,sans-serif; color:var(--sage); }
+    .px-nav { display:flex; gap:18px; flex-wrap:wrap; font-family:system-ui,sans-serif; font-size:14px; }
+    .px-nav a { text-decoration:none; }
+    .px-nav a:hover { text-decoration:underline; }
+    .px-hero { text-align:center; padding:64px 5vw 40px; background:linear-gradient(180deg,#efe8d3,var(--cream)); }
+    .px-hero h1 { font-size:clamp(30px,5vw,52px); margin:0 0 12px; font-weight:600; }
+    .px-hero p { max-width:620px; margin:0 auto 22px; font-size:18px; }
+    .px-cta { display:inline-block; background:var(--green); color:#f6f1e4!important; padding:12px 26px; border-radius:999px; text-decoration:none; font-family:system-ui,sans-serif; font-size:15px; }
+    .px-note { font-family:system-ui,sans-serif; font-size:13px; margin-top:16px; color:#5d7262; }
+    .px-chips { display:flex; gap:10px; flex-wrap:wrap; justify-content:center; padding:18px 5vw; position:sticky; top:0; background:var(--cream); z-index:5; border-bottom:1px solid var(--line); }
+    .px-chip { font:14px system-ui,sans-serif; border:1px solid var(--green); background:transparent; color:var(--green); padding:8px 16px; border-radius:999px; cursor:pointer; }
+    .px-chip.is-on { background:var(--green); color:#f6f1e4; }
+    .px-theme { padding:36px 5vw 8px; max-width:1280px; margin:0 auto; }
+    .px-theme h2 { font-size:30px; margin:0; }
+    .px-sub { margin:4px 0 20px; color:#5d7262; font-family:system-ui,sans-serif; font-size:15px; }
+    .px-grid { display:grid; grid-template-columns:repeat(auto-fill,minmax(230px,1fr)); gap:20px; }
+    .px-card { background:var(--card); border:1px solid var(--line); border-radius:14px; overflow:hidden; display:flex; flex-direction:column; }
+    .px-img { display:block; aspect-ratio:2/3; background:#eee6d0; }
+    .px-img img { width:100%; height:100%; object-fit:cover; display:block; }
+    .px-body { padding:14px 16px 16px; display:flex; flex-direction:column; gap:6px; flex:1; }
+    .px-cat { margin:0; font:11px system-ui,sans-serif; text-transform:uppercase; letter-spacing:.08em; color:var(--sage); }
+    .px-body h3 { margin:0; font-size:17px; line-height:1.3; }
+    .px-blurb { margin:0; font-family:system-ui,sans-serif; font-size:14px; color:#4c6252; }
+    .px-price { margin:2px 0; font:600 16px system-ui,sans-serif; }
+    .px-price span { display:block; font-weight:400; font-size:11px; color:#6d7f71; }
+    .px-price .px-price-amt { display:inline; font-weight:600; font-size:16px; color:var(--green); }
+    .px-btn { margin-top:auto; text-align:center; background:var(--green); color:#f6f1e4!important; padding:10px; border-radius:10px; text-decoration:none; font:600 14px system-ui,sans-serif; }
+    .px-aff { margin:4px 0 0; font:11px system-ui,sans-serif; color:#6d7f71; }
+    .px-foot { margin-top:40px; padding:30px 5vw; background:var(--green); color:#f6f1e4; text-align:center; font:13px/1.6 system-ui,sans-serif; }
+    .px-foot a { color:#f6f1e4; }
+    [hidden] { display:none!important; }
+  </style>
+</head>
+<body>
+<script>
+/* ============================================================
+   PUMPLIX STORE CONFIG — edit this object only
+   Theme tracking IDs (oakandhem-org-20, oakandhem-fit-20,
+   oakandhem-gal-20, oakandhem-cozy-20, oakandhem-self-20)
+   have NOT been created in Associates Central yet.
+   Every theme stays on oakandhem-20 until they exist; then
+   swap the values below.
+   showPrices is the single on/off switch for static prices
+   (Amazon's Operating Agreement restricts static prices
+   outside the PA-API).
+   ============================================================ */
+const CONFIG = {
+  tags: {
+    org:  "oakandhem-20", // New Year Organization / home organization
+    fit:  "oakandhem-20", // New Year Fitness / home workouts
+    gal:  "oakandhem-20", // Galentine's / Valentine's gifts
+    cozy: "oakandhem-20", // Cozy blankets
+    self: "oakandhem-20"  // Self-care night routine
+  },
+  showPrices: true
+};
+</script>
+<div class="px">
+  <div class="px-top">As an Amazon Associate I earn from qualifying purchases</div>
+  <header class="px-head">
+    <a class="px-brand" href="./"><span class="px-logo">P</span><span><b>Pumplix</b><small>Cozy Home, Self-Care &amp; Gift Ideas</small></span></a>
+    <nav class="px-nav" aria-label="Themes"><a href="#org">New Year Organization</a><a href="#fit">New Year Fitness</a><a href="#gal">Galentine&#x27;s</a><a href="#cozy">Cozy Blankets</a><a href="#self">Self-Care</a></nav>
+  </header>
+  <div class="px-hero">
+    <h1>Pumplix | Cozy Home, Self-Care &amp; Gift Ideas</h1>
+    <p>Hand-picked finds for tidy closets, home workouts, Galentine's gifts, cozy nights and self-care. Tap any card to see it on Amazon.</p>
+    <a class="px-cta" href="#org">Shop Our Finds</a>
+    <p class="px-note">As an Amazon Associate I earn from qualifying purchases</p>
+  </div>
+  <div class="px-chips" role="group" aria-label="Filter by theme"><button class="px-chip is-on" data-f="all" type="button">All</button><button class="px-chip" data-f="org" type="button">New Year Organization</button><button class="px-chip" data-f="fit" type="button">New Year Fitness</button><button class="px-chip" data-f="gal" type="button">Galentine&#x27;s</button><button class="px-chip" data-f="cozy" type="button">Cozy Blankets</button><button class="px-chip" data-f="self" type="button">Self-Care</button></div>
+  <section class="px-theme" id="org" data-theme="org"><h2>New Year Organization</h2><p class="px-sub">Closets, pantries and drawers, sorted for 2027.</p><div class="px-grid"><article class="px-card" data-theme="org">
+  <a class="px-img" data-asin="B0FG6MR8HJ" data-theme="org" href="https://www.amazon.com/dp/B0FG6MR8HJ?tag=oakandhem-20" target="_blank" rel="sponsored nofollow noopener"><img src="images/org-B0FG6MR8HJ.jpg" alt="A black over-the-door shoe organizer with colorful shoes in clear pockets on a white background." loading="lazy" width="320" height="480"></a>
+  <div class="px-body">
+    <p class="px-cat">New Year Organization</p>
+    <h3>Over the Door Shoe Organizer 10 Tier</h3>
+    <p class="px-blurb">Ten tiers, no tools needed</p>
+    <p class="px-price" data-price="$25.98"><span class="px-price-amt">$25.98</span> <span>Price as of Dec 3, 2026, may change</span></p>
+    <a class="px-btn" data-asin="B0FG6MR8HJ" data-theme="org" href="https://www.amazon.com/dp/B0FG6MR8HJ?tag=oakandhem-20" target="_blank" rel="sponsored nofollow noopener">View on Amazon ↗</a>
+    <p class="px-aff">Affiliate link: I may earn a commission at no extra cost to you.</p>
+  </div>
+</article><article class="px-card" data-theme="org">
+  <a class="px-img" data-asin="B0BZCTXKPZ" data-theme="org" href="https://www.amazon.com/dp/B0BZCTXKPZ?tag=oakandhem-20" target="_blank" rel="sponsored nofollow noopener"><img src="images/org-B0BZCTXKPZ.jpg" alt="Four clear plastic stackable drawers filled with toiletries on a white background." loading="lazy" width="320" height="480"></a>
+  <div class="px-body">
+    <p class="px-cat">New Year Organization</p>
+    <h3>Clear Stackable Storage Drawers 4 Pack</h3>
+    <p class="px-blurb">Clear pull-out drawers that stack</p>
+    <p class="px-price" data-price="$35.99"><span class="px-price-amt">$35.99</span> <span>Price as of Dec 3, 2026, may change</span></p>
+    <a class="px-btn" data-asin="B0BZCTXKPZ" data-theme="org" href="https://www.amazon.com/dp/B0BZCTXKPZ?tag=oakandhem-20" target="_blank" rel="sponsored nofollow noopener">View on Amazon ↗</a>
+    <p class="px-aff">Affiliate link: I may earn a commission at no extra cost to you.</p>
+  </div>
+</article><article class="px-card" data-theme="org">
+  <a class="px-img" data-asin="B0FLDL496M" data-theme="org" href="https://www.amazon.com/dp/B0FLDL496M?tag=oakandhem-20" target="_blank" rel="sponsored nofollow noopener"><img src="images/org-B0FLDL496M.jpg" alt="A cream hanging over-the-door organizer with six shelves on a white background." loading="lazy" width="320" height="480"></a>
+  <div class="px-body">
+    <p class="px-cat">New Year Organization</p>
+    <h3>Over the Door Organizer 6 Shelf</h3>
+    <p class="px-blurb">Six shelves plus mesh pockets</p>
+    <p class="px-price" data-price="$31.98"><span class="px-price-amt">$31.98</span> <span>Price as of Dec 3, 2026, may change</span></p>
+    <a class="px-btn" data-asin="B0FLDL496M" data-theme="org" href="https://www.amazon.com/dp/B0FLDL496M?tag=oakandhem-20" target="_blank" rel="sponsored nofollow noopener">View on Amazon ↗</a>
+    <p class="px-aff">Affiliate link: I may earn a commission at no extra cost to you.</p>
+  </div>
+</article><article class="px-card" data-theme="org">
+  <a class="px-img" data-asin="B0BZNPDHR9" data-theme="org" href="https://www.amazon.com/dp/B0BZNPDHR9?tag=oakandhem-20" target="_blank" rel="sponsored nofollow noopener"><img src="images/org-B0BZNPDHR9.jpg" alt="Clear two-tier pull-out organizer drawers on a white background." loading="lazy" width="320" height="480"></a>
+  <div class="px-body">
+    <p class="px-cat">New Year Organization</p>
+    <h3>Under Sink Organizer Pull Out 2 Tier</h3>
+    <p class="px-blurb">Two-tier pull-out drawers</p>
+    <p class="px-price" data-price="$30.98"><span class="px-price-amt">$30.98</span> <span>Price as of Dec 3, 2026, may change</span></p>
+    <a class="px-btn" data-asin="B0BZNPDHR9" data-theme="org" href="https://www.amazon.com/dp/B0BZNPDHR9?tag=oakandhem-20" target="_blank" rel="sponsored nofollow noopener">View on Amazon ↗</a>
+    <p class="px-aff">Affiliate link: I may earn a commission at no extra cost to you.</p>
+  </div>
+</article><article class="px-card" data-theme="org">
+  <a class="px-img" data-asin="B0FH6TB5DW" data-theme="org" href="https://www.amazon.com/dp/B0FH6TB5DW?tag=oakandhem-20" target="_blank" rel="sponsored nofollow noopener"><img src="images/org-B0FH6TB5DW.jpg" alt="A sage green hardcover 2027 weekly and monthly planner on a white background." loading="lazy" width="320" height="480"></a>
+  <div class="px-body">
+    <p class="px-cat">New Year Organization</p>
+    <h3>2027 Planner Weekly and Monthly A5</h3>
+    <p class="px-blurb">Weekly and monthly pages, A5</p>
+    <p class="px-price" data-price="$9.99"><span class="px-price-amt">$9.99</span> <span>Price as of Dec 3, 2026, may change</span></p>
+    <a class="px-btn" data-asin="B0FH6TB5DW" data-theme="org" href="https://www.amazon.com/dp/B0FH6TB5DW?tag=oakandhem-20" target="_blank" rel="sponsored nofollow noopener">View on Amazon ↗</a>
+    <p class="px-aff">Affiliate link: I may earn a commission at no extra cost to you.</p>
+  </div>
+</article><article class="px-card" data-theme="org">
+  <a class="px-img" data-asin="B0HLG4L7ZS" data-theme="org" href="https://www.amazon.com/dp/B0HLG4L7ZS?tag=oakandhem-20" target="_blank" rel="sponsored nofollow noopener"><img src="images/org-B0HLG4L7ZS.jpg" alt="Five white stackable closet storage bins with folded clothes on a white background." loading="lazy" width="320" height="480"></a>
+  <div class="px-body">
+    <p class="px-cat">New Year Organization</p>
+    <h3>Stackable Closet Organizer Bins 5 Pack</h3>
+    <p class="px-blurb">Five stackable bins for shelves</p>
+    <p class="px-price" data-price="$59.99"><span class="px-price-amt">$59.99</span> <span>Price as of Dec 3, 2026, may change</span></p>
+    <a class="px-btn" data-asin="B0HLG4L7ZS" data-theme="org" href="https://www.amazon.com/dp/B0HLG4L7ZS?tag=oakandhem-20" target="_blank" rel="sponsored nofollow noopener">View on Amazon ↗</a>
+    <p class="px-aff">Affiliate link: I may earn a commission at no extra cost to you.</p>
+  </div>
+</article><article class="px-card" data-theme="org">
+  <a class="px-img" data-asin="B0C9ZHWC9K" data-theme="org" href="https://www.amazon.com/dp/B0C9ZHWC9K?tag=oakandhem-20" target="_blank" rel="sponsored nofollow noopener"><img src="images/org-B0C9ZHWC9K.jpg" alt="A rotating desk organizer holding pencils and scissors on a tidy wooden desk." loading="lazy" width="320" height="480"></a>
+  <div class="px-body">
+    <p class="px-cat">New Year Organization</p>
+    <h3>Desk Pen Holder 360 Rotating</h3>
+    <p class="px-blurb">Five slots for every tool</p>
+    <p class="px-price" data-price="$9.98"><span class="px-price-amt">$9.98</span> <span>Price as of Dec 3, 2026, may change</span></p>
+    <a class="px-btn" data-asin="B0C9ZHWC9K" data-theme="org" href="https://www.amazon.com/dp/B0C9ZHWC9K?tag=oakandhem-20" target="_blank" rel="sponsored nofollow noopener">View on Amazon ↗</a>
+    <p class="px-aff">Affiliate link: I may earn a commission at no extra cost to you.</p>
+  </div>
+</article><article class="px-card" data-theme="org">
+  <a class="px-img" data-asin="B0BZ3GHM8N" data-theme="org" href="https://www.amazon.com/dp/B0BZ3GHM8N?tag=oakandhem-20" target="_blank" rel="sponsored nofollow noopener"><img src="images/org-B0BZ3GHM8N.jpg" alt="A black metal mesh under-desk cable tray with mounting hardware on a white background." loading="lazy" width="320" height="480"></a>
+  <div class="px-body">
+    <p class="px-cat">New Year Organization</p>
+    <h3>Under Desk Cable Management Tray No Drill</h3>
+    <p class="px-blurb">Metal mesh tray, no drilling</p>
+    <p class="px-price" data-price="$13.89"><span class="px-price-amt">$13.89</span> <span>Price as of Dec 3, 2026, may change</span></p>
+    <a class="px-btn" data-asin="B0BZ3GHM8N" data-theme="org" href="https://www.amazon.com/dp/B0BZ3GHM8N?tag=oakandhem-20" target="_blank" rel="sponsored nofollow noopener">View on Amazon ↗</a>
+    <p class="px-aff">Affiliate link: I may earn a commission at no extra cost to you.</p>
+  </div>
+</article><article class="px-card" data-theme="org">
+  <a class="px-img" data-asin="B0BBZYKGYV" data-theme="org" href="https://www.amazon.com/dp/B0BBZYKGYV?tag=oakandhem-20" target="_blank" rel="sponsored nofollow noopener"><img src="images/org-B0BBZYKGYV.jpg" alt="A black three-tier metal shoe rack holding sneakers and boots on a white background." loading="lazy" width="320" height="480"></a>
+  <div class="px-body">
+    <p class="px-cat">New Year Organization</p>
+    <h3>3 Tier Metal Shoe Rack for Closet</h3>
+    <p class="px-blurb">A long three-tier metal rack</p>
+    <p class="px-price" data-price="$30.99"><span class="px-price-amt">$30.99</span> <span>Price as of Dec 3, 2026, may change</span></p>
+    <a class="px-btn" data-asin="B0BBZYKGYV" data-theme="org" href="https://www.amazon.com/dp/B0BBZYKGYV?tag=oakandhem-20" target="_blank" rel="sponsored nofollow noopener">View on Amazon ↗</a>
+    <p class="px-aff">Affiliate link: I may earn a commission at no extra cost to you.</p>
+  </div>
+</article><article class="px-card" data-theme="org">
+  <a class="px-img" data-asin="B0CS3FBC6W" data-theme="org" href="https://www.amazon.com/dp/B0CS3FBC6W?tag=oakandhem-20" target="_blank" rel="sponsored nofollow noopener"><img src="images/org-B0CS3FBC6W.jpg" alt="A clear two-tier lazy susan turntable on a white background." loading="lazy" width="320" height="480"></a>
+  <div class="px-body">
+    <p class="px-cat">New Year Organization</p>
+    <h3>2 Tier Lazy Susan Organizer for Cabinet</h3>
+    <p class="px-blurb">Two-tier clear turntable</p>
+    <p class="px-price" data-price="$12.99"><span class="px-price-amt">$12.99</span> <span>Price as of Dec 3, 2026, may change</span></p>
+    <a class="px-btn" data-asin="B0CS3FBC6W" data-theme="org" href="https://www.amazon.com/dp/B0CS3FBC6W?tag=oakandhem-20" target="_blank" rel="sponsored nofollow noopener">View on Amazon ↗</a>
+    <p class="px-aff">Affiliate link: I may earn a commission at no extra cost to you.</p>
+  </div>
+</article><article class="px-card" data-theme="org">
+  <a class="px-img" data-asin="B0C3H9MJQV" data-theme="org" href="https://www.amazon.com/dp/B0C3H9MJQV?tag=oakandhem-20" target="_blank" rel="sponsored nofollow noopener"><img src="images/org-B0C3H9MJQV.jpg" alt="A black metal magnetic shelf close-up on a white background." loading="lazy" width="320" height="480"></a>
+  <div class="px-body">
+    <p class="px-cat">New Year Organization</p>
+    <h3>Magnetic Spice Rack for Refrigerator 4 Pack</h3>
+    <p class="px-blurb">Four magnetic spice shelves</p>
+    <p class="px-price" data-price="$19.99"><span class="px-price-amt">$19.99</span> <span>Price as of Dec 3, 2026, may change</span></p>
+    <a class="px-btn" data-asin="B0C3H9MJQV" data-theme="org" href="https://www.amazon.com/dp/B0C3H9MJQV?tag=oakandhem-20" target="_blank" rel="sponsored nofollow noopener">View on Amazon ↗</a>
+    <p class="px-aff">Affiliate link: I may earn a commission at no extra cost to you.</p>
+  </div>
+</article><article class="px-card" data-theme="org">
+  <a class="px-img" data-asin="B07SYPLVTG" data-theme="org" href="https://www.amazon.com/dp/B07SYPLVTG?tag=oakandhem-20" target="_blank" rel="sponsored nofollow noopener"><img src="images/org-B07SYPLVTG.jpg" alt="A grey six-shelf hanging closet organizer with folded clothes on a white background." loading="lazy" width="320" height="480"></a>
+  <div class="px-body">
+    <p class="px-cat">New Year Organization</p>
+    <h3>Hanging Closet Organizer 6 Shelf</h3>
+    <p class="px-blurb">Six hanging shelves</p>
+    <p class="px-price" data-price="$14.98"><span class="px-price-amt">$14.98</span> <span>Price as of Dec 3, 2026, may change</span></p>
+    <a class="px-btn" data-asin="B07SYPLVTG" data-theme="org" href="https://www.amazon.com/dp/B07SYPLVTG?tag=oakandhem-20" target="_blank" rel="sponsored nofollow noopener">View on Amazon ↗</a>
+    <p class="px-aff">Affiliate link: I may earn a commission at no extra cost to you.</p>
+  </div>
+</article></div></section><section class="px-theme" id="fit" data-theme="fit"><h2>New Year Fitness</h2><p class="px-sub">Small-space home workout gear for the new year.</p><div class="px-grid"><article class="px-card" data-theme="fit">
+  <a class="px-img" data-asin="B0FJFKRQ8B" data-theme="fit" href="https://www.amazon.com/dp/B0FJFKRQ8B?tag=oakandhem-20" target="_blank" rel="sponsored nofollow noopener"><img src="images/fit-B0FJFKRQ8B.jpg" alt="Five colorful long loop resistance bands next to a man standing in a gym on a white background." loading="lazy" width="320" height="480"></a>
+  <div class="px-body">
+    <p class="px-cat">New Year Fitness</p>
+    <h3>Pull Up Assistance Bands Set of 5</h3>
+    <p class="px-blurb">Long loop bands for home workouts</p>
+    <p class="px-price" data-price="$17.99"><span class="px-price-amt">$17.99</span> <span>Price as of Dec 3, 2026, may change</span></p>
+    <a class="px-btn" data-asin="B0FJFKRQ8B" data-theme="fit" href="https://www.amazon.com/dp/B0FJFKRQ8B?tag=oakandhem-20" target="_blank" rel="sponsored nofollow noopener">View on Amazon ↗</a>
+    <p class="px-aff">Affiliate link: I may earn a commission at no extra cost to you.</p>
+  </div>
+</article><article class="px-card" data-theme="fit">
+  <a class="px-img" data-asin="B09FPXGLGF" data-theme="fit" href="https://www.amazon.com/dp/B09FPXGLGF?tag=oakandhem-20" target="_blank" rel="sponsored nofollow noopener"><img src="images/fit-B09FPXGLGF.jpg" alt="A pair of teal gradient 32 oz water bottles with time markers on a white background." loading="lazy" width="320" height="480"></a>
+  <div class="px-body">
+    <p class="px-cat">New Year Fitness</p>
+    <h3>Water Bottle with Time Marker 32 oz</h3>
+    <p class="px-blurb">32 oz with time markers</p>
+    <p class="px-price" data-price="$8.99"><span class="px-price-amt">$8.99</span> <span>Price as of Dec 3, 2026, may change</span></p>
+    <a class="px-btn" data-asin="B09FPXGLGF" data-theme="fit" href="https://www.amazon.com/dp/B09FPXGLGF?tag=oakandhem-20" target="_blank" rel="sponsored nofollow noopener">View on Amazon ↗</a>
+    <p class="px-aff">Affiliate link: I may earn a commission at no extra cost to you.</p>
+  </div>
+</article><article class="px-card" data-theme="fit">
+  <a class="px-img" data-asin="B0CJFRCT2L" data-theme="fit" href="https://www.amazon.com/dp/B0CJFRCT2L?tag=oakandhem-20" target="_blank" rel="sponsored nofollow noopener"><img src="images/fit-B0CJFRCT2L.jpg" alt="A hand holding a clear 32 oz sports water bottle with time markers against a white background." loading="lazy" width="320" height="480"></a>
+  <div class="px-body">
+    <p class="px-cat">New Year Fitness</p>
+    <h3>32 oz Water Bottle with Time Marker</h3>
+    <p class="px-blurb">32 oz bottle with time marks</p>
+    <p class="px-price" data-price="$9.99"><span class="px-price-amt">$9.99</span> <span>Price as of Dec 3, 2026, may change</span></p>
+    <a class="px-btn" data-asin="B0CJFRCT2L" data-theme="fit" href="https://www.amazon.com/dp/B0CJFRCT2L?tag=oakandhem-20" target="_blank" rel="sponsored nofollow noopener">View on Amazon ↗</a>
+    <p class="px-aff">Affiliate link: I may earn a commission at no extra cost to you.</p>
+  </div>
+</article><article class="px-card" data-theme="fit">
+  <a class="px-img" data-asin="B0CDQ81X9T" data-theme="fit" href="https://www.amazon.com/dp/B0CDQ81X9T?tag=oakandhem-20" target="_blank" rel="sponsored nofollow noopener"><img src="images/fit-B0CDQ81X9T.jpg" alt="Two teal 32 oz water bottles with straws and time markers on a white background." loading="lazy" width="320" height="480"></a>
+  <div class="px-body">
+    <p class="px-cat">New Year Fitness</p>
+    <h3>Water Bottle with Straw and Time Marker 32 oz</h3>
+    <p class="px-blurb">32 oz with straw and markers</p>
+    <p class="px-price" data-price="$9.49"><span class="px-price-amt">$9.49</span> <span>Price as of Dec 3, 2026, may change</span></p>
+    <a class="px-btn" data-asin="B0CDQ81X9T" data-theme="fit" href="https://www.amazon.com/dp/B0CDQ81X9T?tag=oakandhem-20" target="_blank" rel="sponsored nofollow noopener">View on Amazon ↗</a>
+    <p class="px-aff">Affiliate link: I may earn a commission at no extra cost to you.</p>
+  </div>
+</article><article class="px-card" data-theme="fit">
+  <a class="px-img" data-asin="B0C2GWHBV3" data-theme="fit" href="https://www.amazon.com/dp/B0C2GWHBV3?tag=oakandhem-20" target="_blank" rel="sponsored nofollow noopener"><img src="images/fit-B0C2GWHBV3.jpg" alt="A black jump rope with red foam handles coiled on a white background." loading="lazy" width="320" height="480"></a>
+  <div class="px-body">
+    <p class="px-cat">New Year Fitness</p>
+    <h3>Adjustable Jump Rope for Workouts</h3>
+    <p class="px-blurb">Adjustable rope, foam handles</p>
+    <p class="px-price" data-price="$6.49"><span class="px-price-amt">$6.49</span> <span>Price as of Dec 3, 2026, may change</span></p>
+    <a class="px-btn" data-asin="B0C2GWHBV3" data-theme="fit" href="https://www.amazon.com/dp/B0C2GWHBV3?tag=oakandhem-20" target="_blank" rel="sponsored nofollow noopener">View on Amazon ↗</a>
+    <p class="px-aff">Affiliate link: I may earn a commission at no extra cost to you.</p>
+  </div>
+</article><article class="px-card" data-theme="fit">
+  <a class="px-img" data-asin="B0C5C477Q1" data-theme="fit" href="https://www.amazon.com/dp/B0C5C477Q1?tag=oakandhem-20" target="_blank" rel="sponsored nofollow noopener"><img src="images/fit-B0C5C477Q1.jpg" alt="A pink cordless jump rope with ball ends and a digital counter on a white background." loading="lazy" width="320" height="480"></a>
+  <div class="px-body">
+    <p class="px-cat">New Year Fitness</p>
+    <h3>Cordless Jump Rope with Counter</h3>
+    <p class="px-blurb">Cordless with rep counter</p>
+    <p class="px-price" data-price="$8.97"><span class="px-price-amt">$8.97</span> <span>Price as of Dec 3, 2026, may change</span></p>
+    <a class="px-btn" data-asin="B0C5C477Q1" data-theme="fit" href="https://www.amazon.com/dp/B0C5C477Q1?tag=oakandhem-20" target="_blank" rel="sponsored nofollow noopener">View on Amazon ↗</a>
+    <p class="px-aff">Affiliate link: I may earn a commission at no extra cost to you.</p>
+  </div>
+</article><article class="px-card" data-theme="fit">
+  <a class="px-img" data-asin="B0CRXCBY1Y" data-theme="fit" href="https://www.amazon.com/dp/B0CRXCBY1Y?tag=oakandhem-20" target="_blank" rel="sponsored nofollow noopener"><img src="images/fit-B0CRXCBY1Y.jpg" alt="A purple rolled exercise mat on a white background." loading="lazy" width="320" height="480"></a>
+  <div class="px-body">
+    <p class="px-cat">New Year Fitness</p>
+    <h3>Extra Thick Exercise Mat with Strap</h3>
+    <p class="px-blurb">Extra thick exercise mat</p>
+    <p class="px-price" data-price="$16.23"><span class="px-price-amt">$16.23</span> <span>Price as of Dec 3, 2026, may change</span></p>
+    <a class="px-btn" data-asin="B0CRXCBY1Y" data-theme="fit" href="https://www.amazon.com/dp/B0CRXCBY1Y?tag=oakandhem-20" target="_blank" rel="sponsored nofollow noopener">View on Amazon ↗</a>
+    <p class="px-aff">Affiliate link: I may earn a commission at no extra cost to you.</p>
+  </div>
+</article><article class="px-card" data-theme="fit">
+  <a class="px-img" data-asin="B0D9V6G2SZ" data-theme="fit" href="https://www.amazon.com/dp/B0D9V6G2SZ?tag=oakandhem-20" target="_blank" rel="sponsored nofollow noopener"><img src="images/fit-B0D9V6G2SZ.jpg" alt="Two blue foam yoga blocks stacked on a white background." loading="lazy" width="320" height="480"></a>
+  <div class="px-body">
+    <p class="px-cat">New Year Fitness</p>
+    <h3>Yoga Blocks 2 Pack Foam</h3>
+    <p class="px-blurb">Two foam yoga blocks</p>
+    <p class="px-price" data-price="$12.99"><span class="px-price-amt">$12.99</span> <span>Price as of Dec 3, 2026, may change</span></p>
+    <a class="px-btn" data-asin="B0D9V6G2SZ" data-theme="fit" href="https://www.amazon.com/dp/B0D9V6G2SZ?tag=oakandhem-20" target="_blank" rel="sponsored nofollow noopener">View on Amazon ↗</a>
+    <p class="px-aff">Affiliate link: I may earn a commission at no extra cost to you.</p>
+  </div>
+</article><article class="px-card" data-theme="fit">
+  <a class="px-img" data-asin="B0C9LQPCW9" data-theme="fit" href="https://www.amazon.com/dp/B0C9LQPCW9?tag=oakandhem-20" target="_blank" rel="sponsored nofollow noopener"><img src="images/fit-B0C9LQPCW9.jpg" alt="A green stretching strap with multiple loops laid out on a white background." loading="lazy" width="320" height="480"></a>
+  <div class="px-body">
+    <p class="px-cat">New Year Fitness</p>
+    <h3>Yoga Stretching Strap with Loops</h3>
+    <p class="px-blurb">Ten loops, non-slip</p>
+    <p class="px-price" data-price="$5.99"><span class="px-price-amt">$5.99</span> <span>Price as of Dec 3, 2026, may change</span></p>
+    <a class="px-btn" data-asin="B0C9LQPCW9" data-theme="fit" href="https://www.amazon.com/dp/B0C9LQPCW9?tag=oakandhem-20" target="_blank" rel="sponsored nofollow noopener">View on Amazon ↗</a>
+    <p class="px-aff">Affiliate link: I may earn a commission at no extra cost to you.</p>
+  </div>
+</article><article class="px-card" data-theme="fit">
+  <a class="px-img" data-asin="B0BCFJMQ3B" data-theme="fit" href="https://www.amazon.com/dp/B0BCFJMQ3B?tag=oakandhem-20" target="_blank" rel="sponsored nofollow noopener"><img src="images/fit-B0BCFJMQ3B.jpg" alt="A lavender duffle bag with front pockets on a white background." loading="lazy" width="320" height="480"></a>
+  <div class="px-body">
+    <p class="px-cat">New Year Fitness</p>
+    <h3>Women&#x27;s Gym Duffle Bag with Shoe Compartment</h3>
+    <p class="px-blurb">Duffle with shoe compartment</p>
+    <p class="px-price" data-price="$15.29"><span class="px-price-amt">$15.29</span> <span>Price as of Dec 3, 2026, may change</span></p>
+    <a class="px-btn" data-asin="B0BCFJMQ3B" data-theme="fit" href="https://www.amazon.com/dp/B0BCFJMQ3B?tag=oakandhem-20" target="_blank" rel="sponsored nofollow noopener">View on Amazon ↗</a>
+    <p class="px-aff">Affiliate link: I may earn a commission at no extra cost to you.</p>
+  </div>
+</article><article class="px-card" data-theme="fit">
+  <a class="px-img" data-asin="B0C58Q4FM1" data-theme="fit" href="https://www.amazon.com/dp/B0C58Q4FM1?tag=oakandhem-20" target="_blank" rel="sponsored nofollow noopener"><img src="images/fit-B0C58Q4FM1.jpg" alt="A black quilted duffle bag with a matching toiletry bag on a white background." loading="lazy" width="320" height="480"></a>
+  <div class="px-body">
+    <p class="px-cat">New Year Fitness</p>
+    <h3>Weekender Duffle Bag for Women Gym</h3>
+    <p class="px-blurb">Duffle with shoe compartment</p>
+    <p class="px-price" data-price="$28.99"><span class="px-price-amt">$28.99</span> <span>Price as of Dec 3, 2026, may change</span></p>
+    <a class="px-btn" data-asin="B0C58Q4FM1" data-theme="fit" href="https://www.amazon.com/dp/B0C58Q4FM1?tag=oakandhem-20" target="_blank" rel="sponsored nofollow noopener">View on Amazon ↗</a>
+    <p class="px-aff">Affiliate link: I may earn a commission at no extra cost to you.</p>
+  </div>
+</article><article class="px-card" data-theme="fit">
+  <a class="px-img" data-asin="B0CRKQRM4Z" data-theme="fit" href="https://www.amazon.com/dp/B0CRKQRM4Z?tag=oakandhem-20" target="_blank" rel="sponsored nofollow noopener"><img src="images/fit-B0CRKQRM4Z.jpg" alt="A sage green workout journal with a spiral binding on a white background." loading="lazy" width="320" height="480"></a>
+  <div class="px-body">
+    <p class="px-cat">New Year Fitness</p>
+    <h3>Workout Journal for Women and Men</h3>
+    <p class="px-blurb">Fitness log with guided pages</p>
+    <p class="px-price" data-price="$7.99"><span class="px-price-amt">$7.99</span> <span>Price as of Dec 3, 2026, may change</span></p>
+    <a class="px-btn" data-asin="B0CRKQRM4Z" data-theme="fit" href="https://www.amazon.com/dp/B0CRKQRM4Z?tag=oakandhem-20" target="_blank" rel="sponsored nofollow noopener">View on Amazon ↗</a>
+    <p class="px-aff">Affiliate link: I may earn a commission at no extra cost to you.</p>
+  </div>
+</article></div></section><section class="px-theme" id="gal" data-theme="gal"><h2>Galentine&#x27;s</h2><p class="px-sub">Gift ideas for your favorite people.</p><div class="px-grid"><article class="px-card" data-theme="gal">
+  <a class="px-img" data-asin="B08YWP5QRF" data-theme="gal" href="https://www.amazon.com/dp/B08YWP5QRF?tag=oakandhem-20" target="_blank" rel="sponsored nofollow noopener"><img src="images/gal-B08YWP5QRF.jpg" alt="A boxed set of scratch-off date night idea cards on a white background." loading="lazy" width="320" height="480"></a>
+  <div class="px-body">
+    <p class="px-cat">Galentine&#x27;s</p>
+    <h3>Scratch Off Date Night Ideas for Couples</h3>
+    <p class="px-blurb">Scratch off to pick the date</p>
+    <p class="px-price" data-price="$16.95"><span class="px-price-amt">$16.95</span> <span>Price as of Dec 3, 2026, may change</span></p>
+    <a class="px-btn" data-asin="B08YWP5QRF" data-theme="gal" href="https://www.amazon.com/dp/B08YWP5QRF?tag=oakandhem-20" target="_blank" rel="sponsored nofollow noopener">View on Amazon ↗</a>
+    <p class="px-aff">Affiliate link: I may earn a commission at no extra cost to you.</p>
+  </div>
+</article><article class="px-card" data-theme="gal">
+  <a class="px-img" data-asin="B0BRNZ6FSW" data-theme="gal" href="https://www.amazon.com/dp/B0BRNZ6FSW?tag=oakandhem-20" target="_blank" rel="sponsored nofollow noopener"><img src="images/gal-B0BRNZ6FSW.jpg" alt="A boxed scratch-off date night idea set with a starry light backdrop on a white background." loading="lazy" width="320" height="480"></a>
+  <div class="px-body">
+    <p class="px-cat">Galentine&#x27;s</p>
+    <h3>Scratch Off Date Ideas for Couples</h3>
+    <p class="px-blurb">Scratch off your next date</p>
+    <p class="px-price" data-price="$16.99"><span class="px-price-amt">$16.99</span> <span>Price as of Dec 3, 2026, may change</span></p>
+    <a class="px-btn" data-asin="B0BRNZ6FSW" data-theme="gal" href="https://www.amazon.com/dp/B0BRNZ6FSW?tag=oakandhem-20" target="_blank" rel="sponsored nofollow noopener">View on Amazon ↗</a>
+    <p class="px-aff">Affiliate link: I may earn a commission at no extra cost to you.</p>
+  </div>
+</article><article class="px-card" data-theme="gal">
+  <a class="px-img" data-asin="B0DNZG27NY" data-theme="gal" href="https://www.amazon.com/dp/B0DNZG27NY?tag=oakandhem-20" target="_blank" rel="sponsored nofollow noopener"><img src="images/gal-B0DNZG27NY.jpg" alt="A purple glass flower-shaped jewelry dish with a gold rim on a white background." loading="lazy" width="320" height="480"></a>
+  <div class="px-body">
+    <p class="px-cat">Galentine&#x27;s</p>
+    <h3>Flower Jewelry Dish Ring Holder</h3>
+    <p class="px-blurb">Purple glass flower dish</p>
+    <p class="px-price" data-price="$8.99"><span class="px-price-amt">$8.99</span> <span>Price as of Dec 3, 2026, may change</span></p>
+    <a class="px-btn" data-asin="B0DNZG27NY" data-theme="gal" href="https://www.amazon.com/dp/B0DNZG27NY?tag=oakandhem-20" target="_blank" rel="sponsored nofollow noopener">View on Amazon ↗</a>
+    <p class="px-aff">Affiliate link: I may earn a commission at no extra cost to you.</p>
+  </div>
+</article><article class="px-card" data-theme="gal">
+  <a class="px-img" data-asin="B09JNRXJD6" data-theme="gal" href="https://www.amazon.com/dp/B09JNRXJD6?tag=oakandhem-20" target="_blank" rel="sponsored nofollow noopener"><img src="images/gal-B09JNRXJD6.jpg" alt="A clear glass cup with red enamel rose details, a gold handle and a matching spoon on a white background." loading="lazy" width="320" height="480"></a>
+  <div class="px-body">
+    <p class="px-cat">Galentine&#x27;s</p>
+    <h3>Rose Glass Tea Cup with Spoon</h3>
+    <p class="px-blurb">Rose glass cup and spoon</p>
+    <p class="px-price" data-price="$11.99"><span class="px-price-amt">$11.99</span> <span>Price as of Dec 3, 2026, may change</span></p>
+    <a class="px-btn" data-asin="B09JNRXJD6" data-theme="gal" href="https://www.amazon.com/dp/B09JNRXJD6?tag=oakandhem-20" target="_blank" rel="sponsored nofollow noopener">View on Amazon ↗</a>
+    <p class="px-aff">Affiliate link: I may earn a commission at no extra cost to you.</p>
+  </div>
+</article><article class="px-card" data-theme="gal">
+  <a class="px-img" data-asin="B075P7R3VN" data-theme="gal" href="https://www.amazon.com/dp/B075P7R3VN?tag=oakandhem-20" target="_blank" rel="sponsored nofollow noopener"><img src="images/gal-B075P7R3VN.jpg" alt="Five pairs of colorful cat-face crew socks on a white background." loading="lazy" width="320" height="480"></a>
+  <div class="px-body">
+    <p class="px-cat">Galentine&#x27;s</p>
+    <h3>Cute Cat Socks for Women</h3>
+    <p class="px-blurb">Five pairs of cat crew socks</p>
+    <p class="px-price" data-price="$12.99"><span class="px-price-amt">$12.99</span> <span>Price as of Dec 3, 2026, may change</span></p>
+    <a class="px-btn" data-asin="B075P7R3VN" data-theme="gal" href="https://www.amazon.com/dp/B075P7R3VN?tag=oakandhem-20" target="_blank" rel="sponsored nofollow noopener">View on Amazon ↗</a>
+    <p class="px-aff">Affiliate link: I may earn a commission at no extra cost to you.</p>
+  </div>
+</article><article class="px-card" data-theme="gal">
+  <a class="px-img" data-asin="B07TYM4LMX" data-theme="gal" href="https://www.amazon.com/dp/B07TYM4LMX?tag=oakandhem-20" target="_blank" rel="sponsored nofollow noopener"><img src="images/gal-B07TYM4LMX.jpg" alt="A gift box of four colorful scented candle tins on a white background." loading="lazy" width="320" height="480"></a>
+  <div class="px-body">
+    <p class="px-cat">Galentine&#x27;s</p>
+    <h3>Scented Candles Gift Set for Women</h3>
+    <p class="px-blurb">Four scented soy candles</p>
+    <p class="px-price" data-price="$19.99"><span class="px-price-amt">$19.99</span> <span>Price as of Dec 3, 2026, may change</span></p>
+    <a class="px-btn" data-asin="B07TYM4LMX" data-theme="gal" href="https://www.amazon.com/dp/B07TYM4LMX?tag=oakandhem-20" target="_blank" rel="sponsored nofollow noopener">View on Amazon ↗</a>
+    <p class="px-aff">Affiliate link: I may earn a commission at no extra cost to you.</p>
+  </div>
+</article><article class="px-card" data-theme="gal">
+  <a class="px-img" data-asin="B09VBVDWFL" data-theme="gal" href="https://www.amazon.com/dp/B09VBVDWFL?tag=oakandhem-20" target="_blank" rel="sponsored nofollow noopener"><img src="images/gal-B09VBVDWFL.jpg" alt="A white glass jar candle with a gold lid and a printed message on a white background." loading="lazy" width="320" height="480"></a>
+  <div class="px-body">
+    <p class="px-cat">Galentine&#x27;s</p>
+    <h3>Lavender Soy Candle Gift for Women</h3>
+    <p class="px-blurb">Lavender candle with a message</p>
+    <p class="px-price" data-price="$12.98"><span class="px-price-amt">$12.98</span> <span>Price as of Dec 3, 2026, may change</span></p>
+    <a class="px-btn" data-asin="B09VBVDWFL" data-theme="gal" href="https://www.amazon.com/dp/B09VBVDWFL?tag=oakandhem-20" target="_blank" rel="sponsored nofollow noopener">View on Amazon ↗</a>
+    <p class="px-aff">Affiliate link: I may earn a commission at no extra cost to you.</p>
+  </div>
+</article><article class="px-card" data-theme="gal">
+  <a class="px-img" data-asin="B0CT87TT4T" data-theme="gal" href="https://www.amazon.com/dp/B0CT87TT4T?tag=oakandhem-20" target="_blank" rel="sponsored nofollow noopener"><img src="images/gal-B0CT87TT4T.jpg" alt="A white glass candle jar with a printed message and a rose gold lid on a white background." loading="lazy" width="320" height="480"></a>
+  <div class="px-body">
+    <p class="px-cat">Galentine&#x27;s</p>
+    <h3>Funny Friendship Candle Gift for Women</h3>
+    <p class="px-blurb">Funny candle with a message</p>
+    <p class="px-price" data-price="$7.99"><span class="px-price-amt">$7.99</span> <span>Price as of Dec 3, 2026, may change</span></p>
+    <a class="px-btn" data-asin="B0CT87TT4T" data-theme="gal" href="https://www.amazon.com/dp/B0CT87TT4T?tag=oakandhem-20" target="_blank" rel="sponsored nofollow noopener">View on Amazon ↗</a>
+    <p class="px-aff">Affiliate link: I may earn a commission at no extra cost to you.</p>
+  </div>
+</article><article class="px-card" data-theme="gal">
+  <a class="px-img" data-asin="B0BBVXRZ3F" data-theme="gal" href="https://www.amazon.com/dp/B0BBVXRZ3F?tag=oakandhem-20" target="_blank" rel="sponsored nofollow noopener"><img src="images/gal-B0BBVXRZ3F.jpg" alt="A white glass jar candle with a gold lid and a printed friendship message on a white background." loading="lazy" width="320" height="480"></a>
+  <div class="px-body">
+    <p class="px-cat">Galentine&#x27;s</p>
+    <h3>Gift Candle for Best Friend</h3>
+    <p class="px-blurb">A sweet message candle</p>
+    <p class="px-price" data-price="$7.99"><span class="px-price-amt">$7.99</span> <span>Price as of Dec 3, 2026, may change</span></p>
+    <a class="px-btn" data-asin="B0BBVXRZ3F" data-theme="gal" href="https://www.amazon.com/dp/B0BBVXRZ3F?tag=oakandhem-20" target="_blank" rel="sponsored nofollow noopener">View on Amazon ↗</a>
+    <p class="px-aff">Affiliate link: I may earn a commission at no extra cost to you.</p>
+  </div>
+</article><article class="px-card" data-theme="gal">
+  <a class="px-img" data-asin="B082YJ6NMN" data-theme="gal" href="https://www.amazon.com/dp/B082YJ6NMN?tag=oakandhem-20" target="_blank" rel="sponsored nofollow noopener"><img src="images/gal-B082YJ6NMN.jpg" alt="A delicate gold heart pendant necklace on a white background." loading="lazy" width="320" height="480"></a>
+  <div class="px-body">
+    <p class="px-cat">Galentine&#x27;s</p>
+    <h3>Gold Heart Necklace for Women</h3>
+    <p class="px-blurb">Gold plated heart pendant</p>
+    <p class="px-price" data-price="$13.95"><span class="px-price-amt">$13.95</span> <span>Price as of Dec 3, 2026, may change</span></p>
+    <a class="px-btn" data-asin="B082YJ6NMN" data-theme="gal" href="https://www.amazon.com/dp/B082YJ6NMN?tag=oakandhem-20" target="_blank" rel="sponsored nofollow noopener">View on Amazon ↗</a>
+    <p class="px-aff">Affiliate link: I may earn a commission at no extra cost to you.</p>
+  </div>
+</article><article class="px-card" data-theme="gal">
+  <a class="px-img" data-asin="B0CQVF4RHM" data-theme="gal" href="https://www.amazon.com/dp/B0CQVF4RHM?tag=oakandhem-20" target="_blank" rel="sponsored nofollow noopener"><img src="images/gal-B0CQVF4RHM.jpg" alt="A purple preserved rose inside a gift box with a heart pendant necklace on a white background." loading="lazy" width="320" height="480"></a>
+  <div class="px-body">
+    <p class="px-cat">Galentine&#x27;s</p>
+    <h3>Preserved Rose Gift Box with Necklace</h3>
+    <p class="px-blurb">Preserved purple rose and necklace</p>
+    <p class="px-price" data-price="$35.98"><span class="px-price-amt">$35.98</span> <span>Price as of Dec 3, 2026, may change</span></p>
+    <a class="px-btn" data-asin="B0CQVF4RHM" data-theme="gal" href="https://www.amazon.com/dp/B0CQVF4RHM?tag=oakandhem-20" target="_blank" rel="sponsored nofollow noopener">View on Amazon ↗</a>
+    <p class="px-aff">Affiliate link: I may earn a commission at no extra cost to you.</p>
+  </div>
+</article><article class="px-card" data-theme="gal">
+  <a class="px-img" data-asin="B0CCFYRH46" data-theme="gal" href="https://www.amazon.com/dp/B0CCFYRH46?tag=oakandhem-20" target="_blank" rel="sponsored nofollow noopener"><img src="images/gal-B0CCFYRH46.jpg" alt="A preserved red rose in a black gift box with a heart pendant necklace on a white background." loading="lazy" width="320" height="480"></a>
+  <div class="px-body">
+    <p class="px-cat">Galentine&#x27;s</p>
+    <h3>Preserved Red Rose Gift Box with Necklace</h3>
+    <p class="px-blurb">Preserved rose with a necklace</p>
+    <p class="px-price" data-price="$39.99"><span class="px-price-amt">$39.99</span> <span>Price as of Dec 3, 2026, may change</span></p>
+    <a class="px-btn" data-asin="B0CCFYRH46" data-theme="gal" href="https://www.amazon.com/dp/B0CCFYRH46?tag=oakandhem-20" target="_blank" rel="sponsored nofollow noopener">View on Amazon ↗</a>
+    <p class="px-aff">Affiliate link: I may earn a commission at no extra cost to you.</p>
+  </div>
+</article></div></section><section class="px-theme" id="cozy" data-theme="cozy"><h2>Cozy Blankets</h2><p class="px-sub">Throws and wraps for winter nights.</p><div class="px-grid"><article class="px-card" data-theme="cozy">
+  <a class="px-img" data-asin="B0CSFJR66V" data-theme="cozy" href="https://www.amazon.com/dp/B0CSFJR66V?tag=oakandhem-20" target="_blank" rel="sponsored nofollow noopener"><img src="images/cozy-B0CSFJR66V.jpg" alt="A cream ribbed fleece throw blanket draped over a chair on a white background." loading="lazy" width="320" height="480"></a>
+  <div class="px-body">
+    <p class="px-cat">Cozy Blankets</p>
+    <h3>Ribbed Fleece Throw Blanket Cream</h3>
+    <p class="px-blurb">Cream fleece throw</p>
+    <p class="px-price" data-price="$13.99"><span class="px-price-amt">$13.99</span> <span>Price as of Dec 3, 2026, may change</span></p>
+    <a class="px-btn" data-asin="B0CSFJR66V" data-theme="cozy" href="https://www.amazon.com/dp/B0CSFJR66V?tag=oakandhem-20" target="_blank" rel="sponsored nofollow noopener">View on Amazon ↗</a>
+    <p class="px-aff">Affiliate link: I may earn a commission at no extra cost to you.</p>
+  </div>
+</article><article class="px-card" data-theme="cozy">
+  <a class="px-img" data-asin="B06ZZBVHJ3" data-theme="cozy" href="https://www.amazon.com/dp/B06ZZBVHJ3?tag=oakandhem-20" target="_blank" rel="sponsored nofollow noopener"><img src="images/cozy-B06ZZBVHJ3.jpg" alt="A dark green fleece throw blanket folded neatly on a white background." loading="lazy" width="320" height="480"></a>
+  <div class="px-body">
+    <p class="px-cat">Cozy Blankets</p>
+    <h3>Soft Fleece Throw Blanket for Couch</h3>
+    <p class="px-blurb">Large fleece throw</p>
+    <p class="px-price" data-price="$9.99"><span class="px-price-amt">$9.99</span> <span>Price as of Dec 3, 2026, may change</span></p>
+    <a class="px-btn" data-asin="B06ZZBVHJ3" data-theme="cozy" href="https://www.amazon.com/dp/B06ZZBVHJ3?tag=oakandhem-20" target="_blank" rel="sponsored nofollow noopener">View on Amazon ↗</a>
+    <p class="px-aff">Affiliate link: I may earn a commission at no extra cost to you.</p>
+  </div>
+</article><article class="px-card" data-theme="cozy">
+  <a class="px-img" data-asin="B0D1XJTV1N" data-theme="cozy" href="https://www.amazon.com/dp/B0D1XJTV1N?tag=oakandhem-20" target="_blank" rel="sponsored nofollow noopener"><img src="images/cozy-B0D1XJTV1N.jpg" alt="A taupe bubble faux fur throw blanket draped over a beige sofa." loading="lazy" width="320" height="480"></a>
+  <div class="px-body">
+    <p class="px-cat">Cozy Blankets</p>
+    <h3>Bubble Faux Fur Throw Blanket 50x60</h3>
+    <p class="px-blurb">Bubble faux fur in taupe</p>
+    <p class="px-price" data-price="$35.99"><span class="px-price-amt">$35.99</span> <span>Price as of Dec 3, 2026, may change</span></p>
+    <a class="px-btn" data-asin="B0D1XJTV1N" data-theme="cozy" href="https://www.amazon.com/dp/B0D1XJTV1N?tag=oakandhem-20" target="_blank" rel="sponsored nofollow noopener">View on Amazon ↗</a>
+    <p class="px-aff">Affiliate link: I may earn a commission at no extra cost to you.</p>
+  </div>
+</article><article class="px-card" data-theme="cozy">
+  <a class="px-img" data-asin="B0DPLYNHK5" data-theme="cozy" href="https://www.amazon.com/dp/B0DPLYNHK5?tag=oakandhem-20" target="_blank" rel="sponsored nofollow noopener"><img src="images/cozy-B0DPLYNHK5.jpg" alt="A rust orange textured throw blanket folded on a white background." loading="lazy" width="320" height="480"></a>
+  <div class="px-body">
+    <p class="px-cat">Cozy Blankets</p>
+    <h3>Rust Throw Blanket Soft Fleece</h3>
+    <p class="px-blurb">Textured fleece throw</p>
+    <p class="px-price" data-price="$14.39"><span class="px-price-amt">$14.39</span> <span>Price as of Dec 3, 2026, may change</span></p>
+    <a class="px-btn" data-asin="B0DPLYNHK5" data-theme="cozy" href="https://www.amazon.com/dp/B0DPLYNHK5?tag=oakandhem-20" target="_blank" rel="sponsored nofollow noopener">View on Amazon ↗</a>
+    <p class="px-aff">Affiliate link: I may earn a commission at no extra cost to you.</p>
+  </div>
+</article><article class="px-card" data-theme="cozy">
+  <a class="px-img" data-asin="B0BX92ZT75" data-theme="cozy" href="https://www.amazon.com/dp/B0BX92ZT75?tag=oakandhem-20" target="_blank" rel="sponsored nofollow noopener"><img src="images/cozy-B0BX92ZT75.jpg" alt="A dark grey oversized sherpa hoodie blanket on a white background." loading="lazy" width="320" height="480"></a>
+  <div class="px-body">
+    <p class="px-cat">Cozy Blankets</p>
+    <h3>Wearable Blanket Hoodie Sherpa Fleece</h3>
+    <p class="px-blurb">Oversized hoodie with a pocket</p>
+    <p class="px-price" data-price="$22.94"><span class="px-price-amt">$22.94</span> <span>Price as of Dec 3, 2026, may change</span></p>
+    <a class="px-btn" data-asin="B0BX92ZT75" data-theme="cozy" href="https://www.amazon.com/dp/B0BX92ZT75?tag=oakandhem-20" target="_blank" rel="sponsored nofollow noopener">View on Amazon ↗</a>
+    <p class="px-aff">Affiliate link: I may earn a commission at no extra cost to you.</p>
+  </div>
+</article><article class="px-card" data-theme="cozy">
+  <a class="px-img" data-asin="B0D14WQFZ9" data-theme="cozy" href="https://www.amazon.com/dp/B0D14WQFZ9?tag=oakandhem-20" target="_blank" rel="sponsored nofollow noopener"><img src="images/cozy-B0D14WQFZ9.jpg" alt="A sage green textured fleece throw blanket draped on a chair next to a small table." loading="lazy" width="320" height="480"></a>
+  <div class="px-body">
+    <p class="px-cat">Cozy Blankets</p>
+    <h3>Sage Green Fleece Throw Blanket 50x60</h3>
+    <p class="px-blurb">Textured fleece in sage green</p>
+    <p class="px-price" data-price="$11.99"><span class="px-price-amt">$11.99</span> <span>Price as of Dec 3, 2026, may change</span></p>
+    <a class="px-btn" data-asin="B0D14WQFZ9" data-theme="cozy" href="https://www.amazon.com/dp/B0D14WQFZ9?tag=oakandhem-20" target="_blank" rel="sponsored nofollow noopener">View on Amazon ↗</a>
+    <p class="px-aff">Affiliate link: I may earn a commission at no extra cost to you.</p>
+  </div>
+</article><article class="px-card" data-theme="cozy">
+  <a class="px-img" data-asin="B0C1STVXW5" data-theme="cozy" href="https://www.amazon.com/dp/B0C1STVXW5?tag=oakandhem-20" target="_blank" rel="sponsored nofollow noopener"><img src="images/cozy-B0C1STVXW5.jpg" alt="A woman wearing a navy oversized sherpa blanket hoodie on a white background." loading="lazy" width="320" height="480"></a>
+  <div class="px-body">
+    <p class="px-cat">Cozy Blankets</p>
+    <h3>Wearable Blanket Hoodie Sherpa</h3>
+    <p class="px-blurb">Soft sherpa sweatshirt blanket</p>
+    <p class="px-price" data-price="$19.99"><span class="px-price-amt">$19.99</span> <span>Price as of Dec 3, 2026, may change</span></p>
+    <a class="px-btn" data-asin="B0C1STVXW5" data-theme="cozy" href="https://www.amazon.com/dp/B0C1STVXW5?tag=oakandhem-20" target="_blank" rel="sponsored nofollow noopener">View on Amazon ↗</a>
+    <p class="px-aff">Affiliate link: I may earn a commission at no extra cost to you.</p>
+  </div>
+</article><article class="px-card" data-theme="cozy">
+  <a class="px-img" data-asin="B0C98X5P5V" data-theme="cozy" href="https://www.amazon.com/dp/B0C98X5P5V?tag=oakandhem-20" target="_blank" rel="sponsored nofollow noopener"><img src="images/cozy-B0C98X5P5V.jpg" alt="A cow print electric heated throw blanket with a hand controller on a white background." loading="lazy" width="320" height="480"></a>
+  <div class="px-body">
+    <p class="px-cat">Cozy Blankets</p>
+    <h3>Heated Throw Blanket Electric</h3>
+    <p class="px-blurb">Electric blanket with controller</p>
+    <p class="px-price" data-price="$32.99"><span class="px-price-amt">$32.99</span> <span>Price as of Dec 3, 2026, may change</span></p>
+    <a class="px-btn" data-asin="B0C98X5P5V" data-theme="cozy" href="https://www.amazon.com/dp/B0C98X5P5V?tag=oakandhem-20" target="_blank" rel="sponsored nofollow noopener">View on Amazon ↗</a>
+    <p class="px-aff">Affiliate link: I may earn a commission at no extra cost to you.</p>
+  </div>
+</article><article class="px-card" data-theme="cozy">
+  <a class="px-img" data-asin="B08P8GXHLF" data-theme="cozy" href="https://www.amazon.com/dp/B08P8GXHLF?tag=oakandhem-20" target="_blank" rel="sponsored nofollow noopener"><img src="images/cozy-B08P8GXHLF.jpg" alt="A blue and white buffalo plaid sherpa throw blanket folded on a white background." loading="lazy" width="320" height="480"></a>
+  <div class="px-body">
+    <p class="px-cat">Cozy Blankets</p>
+    <h3>Plaid Sherpa Fleece Throw Blanket 60x80</h3>
+    <p class="px-blurb">Reversible sherpa throw</p>
+    <p class="px-price" data-price="$26.99"><span class="px-price-amt">$26.99</span> <span>Price as of Dec 3, 2026, may change</span></p>
+    <a class="px-btn" data-asin="B08P8GXHLF" data-theme="cozy" href="https://www.amazon.com/dp/B08P8GXHLF?tag=oakandhem-20" target="_blank" rel="sponsored nofollow noopener">View on Amazon ↗</a>
+    <p class="px-aff">Affiliate link: I may earn a commission at no extra cost to you.</p>
+  </div>
+</article><article class="px-card" data-theme="cozy">
+  <a class="px-img" data-asin="B07S74CGPV" data-theme="cozy" href="https://www.amazon.com/dp/B07S74CGPV?tag=oakandhem-20" target="_blank" rel="sponsored nofollow noopener"><img src="images/cozy-B07S74CGPV.jpg" alt="A blue waffle texture fleece blanket folded on a white background." loading="lazy" width="320" height="480"></a>
+  <div class="px-body">
+    <p class="px-cat">Cozy Blankets</p>
+    <h3>Waffle Fleece Throw Blanket for Couch</h3>
+    <p class="px-blurb">Textured fleece blanket</p>
+    <p class="px-price" data-price="$9.99"><span class="px-price-amt">$9.99</span> <span>Price as of Dec 3, 2026, may change</span></p>
+    <a class="px-btn" data-asin="B07S74CGPV" data-theme="cozy" href="https://www.amazon.com/dp/B07S74CGPV?tag=oakandhem-20" target="_blank" rel="sponsored nofollow noopener">View on Amazon ↗</a>
+    <p class="px-aff">Affiliate link: I may earn a commission at no extra cost to you.</p>
+  </div>
+</article><article class="px-card" data-theme="cozy">
+  <a class="px-img" data-asin="B09838MXBJ" data-theme="cozy" href="https://www.amazon.com/dp/B09838MXBJ?tag=oakandhem-20" target="_blank" rel="sponsored nofollow noopener"><img src="images/cozy-B09838MXBJ.jpg" alt="A grey and white chevron heated throw blanket over a couch with a hand controller visible." loading="lazy" width="320" height="480"></a>
+  <div class="px-body">
+    <p class="px-cat">Cozy Blankets</p>
+    <h3>Heated Throw Blanket 5 Heat Levels</h3>
+    <p class="px-blurb">Electric throw with a controller</p>
+    <p class="px-price" data-price="$29.99"><span class="px-price-amt">$29.99</span> <span>Price as of Dec 3, 2026, may change</span></p>
+    <a class="px-btn" data-asin="B09838MXBJ" data-theme="cozy" href="https://www.amazon.com/dp/B09838MXBJ?tag=oakandhem-20" target="_blank" rel="sponsored nofollow noopener">View on Amazon ↗</a>
+    <p class="px-aff">Affiliate link: I may earn a commission at no extra cost to you.</p>
+  </div>
+</article></div></section><section class="px-theme" id="self" data-theme="self"><h2>Self-Care</h2><p class="px-sub">A calmer night routine, one small thing at a time.</p><div class="px-grid"><article class="px-card" data-theme="self">
+  <a class="px-img" data-asin="B0FSQVBQDC" data-theme="self" href="https://www.amazon.com/dp/B0FSQVBQDC?tag=oakandhem-20" target="_blank" rel="sponsored nofollow noopener"><img src="images/self-B0FSQVBQDC.jpg" alt="A man resting with a black contoured sleep mask beside the mask on a white background." loading="lazy" width="320" height="480"></a>
+  <div class="px-body">
+    <p class="px-cat">Self-Care</p>
+    <h3>3D Sleep Mask for Men and Women</h3>
+    <p class="px-blurb">Contoured eye mask</p>
+    <p class="px-price" data-price="$9.99"><span class="px-price-amt">$9.99</span> <span>Price as of Dec 3, 2026, may change</span></p>
+    <a class="px-btn" data-asin="B0FSQVBQDC" data-theme="self" href="https://www.amazon.com/dp/B0FSQVBQDC?tag=oakandhem-20" target="_blank" rel="sponsored nofollow noopener">View on Amazon ↗</a>
+    <p class="px-aff">Affiliate link: I may earn a commission at no extra cost to you.</p>
+  </div>
+</article><article class="px-card" data-theme="self">
+  <a class="px-img" data-asin="B078HWZJWS" data-theme="self" href="https://www.amazon.com/dp/B078HWZJWS?tag=oakandhem-20" target="_blank" rel="sponsored nofollow noopener"><img src="images/self-B078HWZJWS.jpg" alt="Pink and beige microfiber hair towel wraps beside a smiling woman wearing one on a white background." loading="lazy" width="320" height="480"></a>
+  <div class="px-body">
+    <p class="px-cat">Self-Care</p>
+    <h3>Microfiber Hair Towel Wrap 2 Pack</h3>
+    <p class="px-blurb">Hair towel wrap with a button</p>
+    <p class="px-price" data-price="$9.98"><span class="px-price-amt">$9.98</span> <span>Price as of Dec 3, 2026, may change</span></p>
+    <a class="px-btn" data-asin="B078HWZJWS" data-theme="self" href="https://www.amazon.com/dp/B078HWZJWS?tag=oakandhem-20" target="_blank" rel="sponsored nofollow noopener">View on Amazon ↗</a>
+    <p class="px-aff">Affiliate link: I may earn a commission at no extra cost to you.</p>
+  </div>
+</article><article class="px-card" data-theme="self">
+  <a class="px-img" data-asin="B08S31RWBK" data-theme="self" href="https://www.amazon.com/dp/B08S31RWBK?tag=oakandhem-20" target="_blank" rel="sponsored nofollow noopener"><img src="images/self-B08S31RWBK.jpg" alt="Three microfiber hair towel wraps in pink, grey and blue next to a smiling woman." loading="lazy" width="320" height="480"></a>
+  <div class="px-body">
+    <p class="px-cat">Self-Care</p>
+    <h3>Hair Towel Wrap 3 Pack for Women</h3>
+    <p class="px-blurb">Microfiber wraps in three colors</p>
+    <p class="px-price" data-price="$12.99"><span class="px-price-amt">$12.99</span> <span>Price as of Dec 3, 2026, may change</span></p>
+    <a class="px-btn" data-asin="B08S31RWBK" data-theme="self" href="https://www.amazon.com/dp/B08S31RWBK?tag=oakandhem-20" target="_blank" rel="sponsored nofollow noopener">View on Amazon ↗</a>
+    <p class="px-aff">Affiliate link: I may earn a commission at no extra cost to you.</p>
+  </div>
+</article><article class="px-card" data-theme="self">
+  <a class="px-img" data-asin="B087JJ3M15" data-theme="self" href="https://www.amazon.com/dp/B087JJ3M15?tag=oakandhem-20" target="_blank" rel="sponsored nofollow noopener"><img src="images/self-B087JJ3M15.jpg" alt="Two dark grey satin pillowcases stacked on a white background." loading="lazy" width="320" height="480"></a>
+  <div class="px-body">
+    <p class="px-cat">Self-Care</p>
+    <h3>Satin Pillowcase Set of 2 Queen</h3>
+    <p class="px-blurb">Set of two satin pillowcases</p>
+    <p class="px-price" data-price="$5.79"><span class="px-price-amt">$5.79</span> <span>Price as of Dec 3, 2026, may change</span></p>
+    <a class="px-btn" data-asin="B087JJ3M15" data-theme="self" href="https://www.amazon.com/dp/B087JJ3M15?tag=oakandhem-20" target="_blank" rel="sponsored nofollow noopener">View on Amazon ↗</a>
+    <p class="px-aff">Affiliate link: I may earn a commission at no extra cost to you.</p>
+  </div>
+</article><article class="px-card" data-theme="self">
+  <a class="px-img" data-asin="B0G2T2J5C5" data-theme="self" href="https://www.amazon.com/dp/B0G2T2J5C5?tag=oakandhem-20" target="_blank" rel="sponsored nofollow noopener"><img src="images/self-B0G2T2J5C5.jpg" alt="A grey mesh bath pillow with suction cups on a white background." loading="lazy" width="320" height="480"></a>
+  <div class="px-body">
+    <p class="px-cat">Self-Care</p>
+    <h3>Bath Pillow for Tub with Air Mesh</h3>
+    <p class="px-blurb">Soft mesh bath pillow</p>
+    <p class="px-price" data-price="$22.69"><span class="px-price-amt">$22.69</span> <span>Price as of Dec 3, 2026, may change</span></p>
+    <a class="px-btn" data-asin="B0G2T2J5C5" data-theme="self" href="https://www.amazon.com/dp/B0G2T2J5C5?tag=oakandhem-20" target="_blank" rel="sponsored nofollow noopener">View on Amazon ↗</a>
+    <p class="px-aff">Affiliate link: I may earn a commission at no extra cost to you.</p>
+  </div>
+</article><article class="px-card" data-theme="self">
+  <a class="px-img" data-asin="B0DJDQ7P4C" data-theme="self" href="https://www.amazon.com/dp/B0DJDQ7P4C?tag=oakandhem-20" target="_blank" rel="sponsored nofollow noopener"><img src="images/self-B0DJDQ7P4C.jpg" alt="A bamboo bathtub tray holding a tablet, a candle and a drink on a white background." loading="lazy" width="320" height="480"></a>
+  <div class="px-body">
+    <p class="px-cat">Self-Care</p>
+    <h3>Bamboo Bathtub Tray Caddy</h3>
+    <p class="px-blurb">Expandable bamboo tray</p>
+    <p class="px-price" data-price="$29.97"><span class="px-price-amt">$29.97</span> <span>Price as of Dec 3, 2026, may change</span></p>
+    <a class="px-btn" data-asin="B0DJDQ7P4C" data-theme="self" href="https://www.amazon.com/dp/B0DJDQ7P4C?tag=oakandhem-20" target="_blank" rel="sponsored nofollow noopener">View on Amazon ↗</a>
+    <p class="px-aff">Affiliate link: I may earn a commission at no extra cost to you.</p>
+  </div>
+</article><article class="px-card" data-theme="self">
+  <a class="px-img" data-asin="B0F9NXFRR6" data-theme="self" href="https://www.amazon.com/dp/B0F9NXFRR6?tag=oakandhem-20" target="_blank" rel="sponsored nofollow noopener"><img src="images/self-B0F9NXFRR6.jpg" alt="A hardcover journal with a colorful floral cover on a white background." loading="lazy" width="320" height="480"></a>
+  <div class="px-body">
+    <p class="px-cat">Self-Care</p>
+    <h3>Floral Hardcover Journal for Women</h3>
+    <p class="px-blurb">Floral hardcover with lined pages</p>
+    <p class="px-price" data-price="$6.99"><span class="px-price-amt">$6.99</span> <span>Price as of Dec 3, 2026, may change</span></p>
+    <a class="px-btn" data-asin="B0F9NXFRR6" data-theme="self" href="https://www.amazon.com/dp/B0F9NXFRR6?tag=oakandhem-20" target="_blank" rel="sponsored nofollow noopener">View on Amazon ↗</a>
+    <p class="px-aff">Affiliate link: I may earn a commission at no extra cost to you.</p>
+  </div>
+</article><article class="px-card" data-theme="self">
+  <a class="px-img" data-asin="B0B4BC97JT" data-theme="self" href="https://www.amazon.com/dp/B0B4BC97JT?tag=oakandhem-20" target="_blank" rel="sponsored nofollow noopener"><img src="images/self-B0B4BC97JT.jpg" alt="A cream gratitude journal on a white background." loading="lazy" width="320" height="480"></a>
+  <div class="px-body">
+    <p class="px-cat">Self-Care</p>
+    <h3>Gratitude Journal with Daily Prompts</h3>
+    <p class="px-blurb">Guided gratitude journal</p>
+    <p class="px-price" data-price="$8.99"><span class="px-price-amt">$8.99</span> <span>Price as of Dec 3, 2026, may change</span></p>
+    <a class="px-btn" data-asin="B0B4BC97JT" data-theme="self" href="https://www.amazon.com/dp/B0B4BC97JT?tag=oakandhem-20" target="_blank" rel="sponsored nofollow noopener">View on Amazon ↗</a>
+    <p class="px-aff">Affiliate link: I may earn a commission at no extra cost to you.</p>
+  </div>
+</article><article class="px-card" data-theme="self">
+  <a class="px-img" data-asin="B07FPJHPX1" data-theme="self" href="https://www.amazon.com/dp/B07FPJHPX1?tag=oakandhem-20" target="_blank" rel="sponsored nofollow noopener"><img src="images/self-B07FPJHPX1.jpg" alt="A set of colorful sheet masks tied with a red ribbon on a white background." loading="lazy" width="320" height="480"></a>
+  <div class="px-body">
+    <p class="px-cat">Self-Care</p>
+    <h3>Face Sheet Mask Set 12 Pack</h3>
+    <p class="px-blurb">Twelve sheet masks, gift ready</p>
+    <p class="px-price" data-price="$9.99"><span class="px-price-amt">$9.99</span> <span>Price as of Dec 3, 2026, may change</span></p>
+    <a class="px-btn" data-asin="B07FPJHPX1" data-theme="self" href="https://www.amazon.com/dp/B07FPJHPX1?tag=oakandhem-20" target="_blank" rel="sponsored nofollow noopener">View on Amazon ↗</a>
+    <p class="px-aff">Affiliate link: I may earn a commission at no extra cost to you.</p>
+  </div>
+</article><article class="px-card" data-theme="self">
+  <a class="px-img" data-asin="B0FWPGZKPQ" data-theme="self" href="https://www.amazon.com/dp/B0FWPGZKPQ?tag=oakandhem-20" target="_blank" rel="sponsored nofollow noopener"><img src="images/self-B0FWPGZKPQ.jpg" alt="A stack of black satin scrunchies on a white background." loading="lazy" width="320" height="480"></a>
+  <div class="px-body">
+    <p class="px-cat">Self-Care</p>
+    <h3>Satin Scrunchies for Women 8 Pack</h3>
+    <p class="px-blurb">Eight black satin scrunchies</p>
+    <p class="px-price" data-price="$6.99"><span class="px-price-amt">$6.99</span> <span>Price as of Dec 3, 2026, may change</span></p>
+    <a class="px-btn" data-asin="B0FWPGZKPQ" data-theme="self" href="https://www.amazon.com/dp/B0FWPGZKPQ?tag=oakandhem-20" target="_blank" rel="sponsored nofollow noopener">View on Amazon ↗</a>
+    <p class="px-aff">Affiliate link: I may earn a commission at no extra cost to you.</p>
+  </div>
+</article><article class="px-card" data-theme="self">
+  <a class="px-img" data-asin="B0CJC226Q2" data-theme="self" href="https://www.amazon.com/dp/B0CJC226Q2?tag=oakandhem-20" target="_blank" rel="sponsored nofollow noopener"><img src="images/self-B0CJC226Q2.jpg" alt="Sixteen assorted satin scrunchies in black, cream, pink and leopard on a white background." loading="lazy" width="320" height="480"></a>
+  <div class="px-body">
+    <p class="px-cat">Self-Care</p>
+    <h3>Satin Scrunchies 16 Pack for Women</h3>
+    <p class="px-blurb">Sixteen satin scrunchies</p>
+    <p class="px-price" data-price="$7.99"><span class="px-price-amt">$7.99</span> <span>Price as of Dec 3, 2026, may change</span></p>
+    <a class="px-btn" data-asin="B0CJC226Q2" data-theme="self" href="https://www.amazon.com/dp/B0CJC226Q2?tag=oakandhem-20" target="_blank" rel="sponsored nofollow noopener">View on Amazon ↗</a>
+    <p class="px-aff">Affiliate link: I may earn a commission at no extra cost to you.</p>
+  </div>
+</article></div></section>
+  <footer class="px-foot">
+    <p>As an Amazon Associate I earn from qualifying purchases. Links to Amazon are affiliate links: I may earn a commission at no extra cost to you.</p>
+    <p class="px-price-note">Prices are shown as of Dec 3, 2026 and may change; check Amazon for the current price. Product names and images are for illustration; Amazon and the Amazon logo are trademarks of Amazon.com, Inc.</p>
+    <p>&copy; Pumplix</p>
+  </footer>
+</div>
+<script>
+(function () {
+  var tags = (CONFIG && CONFIG.tags) || {};
+  var show = !!(CONFIG && CONFIG.showPrices);
+  document.querySelectorAll("a[data-asin][data-theme]").forEach(function (a) {
+    var tag = tags[a.getAttribute("data-theme")] || "oakandhem-20";
+    a.href = "https://www.amazon.com/dp/" + a.getAttribute("data-asin") + "?tag=" + tag;
+  });
+  document.querySelectorAll(".px-price").forEach(function (el) { el.hidden = !show; });
+  var note = document.querySelector(".px-price-note");
+  if (note) {
+    note.textContent = (show ? "Prices are shown as of Dec 3, 2026 and may change; check Amazon for the current price. " : "") +
+      "Product names and images are for illustration; Amazon and the Amazon logo are trademarks of Amazon.com, Inc.";
+  }
+  var root = document.querySelector(".px");
+  root.querySelectorAll(".px-chip").forEach(function (b) {
+    b.addEventListener("click", function () {
+      root.querySelectorAll(".px-chip").forEach(function (x) { x.classList.toggle("is-on", x === b); });
+      var f = b.dataset.f;
+      root.querySelectorAll(".px-theme").forEach(function (s) { s.hidden = !(f === "all" || s.dataset.theme === f); });
+      if (f !== "all") root.querySelector(".px-chips").scrollIntoView({ behavior: "smooth" });
+    });
+  });
+})();
+</script>
+</body>
+</html>

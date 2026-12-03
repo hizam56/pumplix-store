@@ -1,0 +1,476 @@
+{
+ "org": [
+  {
+   "asin": "B0FG6MR8HJ",
+   "title": "Over the Door Shoe Organizer 10 Tier",
+   "blurb": "Ten tiers, no tools needed",
+   "price": "25.98",
+   "img": "images/org-B0FG6MR8HJ.jpg",
+   "alt": "A black over-the-door shoe organizer with colorful shoes in clear pockets on a white background."
+  },
+  {
+   "asin": "B0BZCTXKPZ",
+   "title": "Clear Stackable Storage Drawers 4 Pack",
+   "blurb": "Clear pull-out drawers that stack",
+   "price": "35.99",
+   "img": "images/org-B0BZCTXKPZ.jpg",
+   "alt": "Four clear plastic stackable drawers filled with toiletries on a white background."
+  },
+  {
+   "asin": "B0FLDL496M",
+   "title": "Over the Door Organizer 6 Shelf",
+   "blurb": "Six shelves plus mesh pockets",
+   "price": "31.98",
+   "img": "images/org-B0FLDL496M.jpg",
+   "alt": "A cream hanging over-the-door organizer with six shelves on a white background."
+  },
+  {
+   "asin": "B0BZNPDHR9",
+   "title": "Under Sink Organizer Pull Out 2 Tier",
+   "blurb": "Two-tier pull-out drawers",
+   "price": "30.98",
+   "img": "images/org-B0BZNPDHR9.jpg",
+   "alt": "Clear two-tier pull-out organizer drawers on a white background."
+  },
+  {
+   "asin": "B0FH6TB5DW",
+   "title": "2027 Planner Weekly and Monthly A5",
+   "blurb": "Weekly and monthly pages, A5",
+   "price": "9.99",
+   "img": "images/org-B0FH6TB5DW.jpg",
+   "alt": "A sage green hardcover 2027 weekly and monthly planner on a white background."
+  },
+  {
+   "asin": "B0HLG4L7ZS",
+   "title": "Stackable Closet Organizer Bins 5 Pack",
+   "blurb": "Five stackable bins for shelves",
+   "price": "59.99",
+   "img": "images/org-B0HLG4L7ZS.jpg",
+   "alt": "Five white stackable closet storage bins with folded clothes on a white background."
+  },
+  {
+   "asin": "B0C9ZHWC9K",
+   "title": "Desk Pen Holder 360 Rotating",
+   "blurb": "Five slots for every tool",
+   "price": "9.98",
+   "img": "images/org-B0C9ZHWC9K.jpg",
+   "alt": "A rotating desk organizer holding pencils and scissors on a tidy wooden desk."
+  },
+  {
+   "asin": "B0BZ3GHM8N",
+   "title": "Under Desk Cable Management Tray No Drill",
+   "blurb": "Metal mesh tray, no drilling",
+   "price": "13.89",
+   "img": "images/org-B0BZ3GHM8N.jpg",
+   "alt": "A black metal mesh under-desk cable tray with mounting hardware on a white background."
+  },
+  {
+   "asin": "B0BBZYKGYV",
+   "title": "3 Tier Metal Shoe Rack for Closet",
+   "blurb": "A long three-tier metal rack",
+   "price": "30.99",
+   "img": "images/org-B0BBZYKGYV.jpg",
+   "alt": "A black three-tier metal shoe rack holding sneakers and boots on a white background."
+  },
+  {
+   "asin": "B0CS3FBC6W",
+   "title": "2 Tier Lazy Susan Organizer for Cabinet",
+   "blurb": "Two-tier clear turntable",
+   "price": "12.99",
+   "img": "images/org-B0CS3FBC6W.jpg",
+   "alt": "A clear two-tier lazy susan turntable on a white background."
+  },
+  {
+   "asin": "B0C3H9MJQV",
+   "title": "Magnetic Spice Rack for Refrigerator 4 Pack",
+   "blurb": "Four magnetic spice shelves",
+   "price": "19.99",
+   "img": "images/org-B0C3H9MJQV.jpg",
+   "alt": "A black metal magnetic shelf close-up on a white background."
+  },
+  {
+   "asin": "B07SYPLVTG",
+   "title": "Hanging Closet Organizer 6 Shelf",
+   "blurb": "Six hanging shelves",
+   "price": "14.98",
+   "img": "images/org-B07SYPLVTG.jpg",
+   "alt": "A grey six-shelf hanging closet organizer with folded clothes on a white background."
+  }
+ ],
+ "fit": [
+  {
+   "asin": "B0FJFKRQ8B",
+   "title": "Pull Up Assistance Bands Set of 5",
+   "blurb": "Long loop bands for home workouts",
+   "price": "17.99",
+   "img": "images/fit-B0FJFKRQ8B.jpg",
+   "alt": "Five colorful long loop resistance bands next to a man standing in a gym on a white background."
+  },
+  {
+   "asin": "B09FPXGLGF",
+   "title": "Water Bottle with Time Marker 32 oz",
+   "blurb": "32 oz with time markers",
+   "price": "8.99",
+   "img": "images/fit-B09FPXGLGF.jpg",
+   "alt": "A pair of teal gradient 32 oz water bottles with time markers on a white background."
+  },
+  {
+   "asin": "B0CJFRCT2L",
+   "title": "32 oz Water Bottle with Time Marker",
+   "blurb": "32 oz bottle with time marks",
+   "price": "9.99",
+   "img": "images/fit-B0CJFRCT2L.jpg",
+   "alt": "A hand holding a clear 32 oz sports water bottle with time markers against a white background."
+  },
+  {
+   "asin": "B0CDQ81X9T",
+   "title": "Water Bottle with Straw and Time Marker 32 oz",
+   "blurb": "32 oz with straw and markers",
+   "price": "9.49",
+   "img": "images/fit-B0CDQ81X9T.jpg",
+   "alt": "Two teal 32 oz water bottles with straws and time markers on a white background."
+  },
+  {
+   "asin": "B0C2GWHBV3",
+   "title": "Adjustable Jump Rope for Workouts",
+   "blurb": "Adjustable rope, foam handles",
+   "price": "6.49",
+   "img": "images/fit-B0C2GWHBV3.jpg",
+   "alt": "A black jump rope with red foam handles coiled on a white background."
+  },
+  {
+   "asin": "B0C5C477Q1",
+   "title": "Cordless Jump Rope with Counter",
+   "blurb": "Cordless with rep counter",
+   "price": "8.97",
+   "img": "images/fit-B0C5C477Q1.jpg",
+   "alt": "A pink cordless jump rope with ball ends and a digital counter on a white background."
+  },
+  {
+   "asin": "B0CRXCBY1Y",
+   "title": "Extra Thick Exercise Mat with Strap",
+   "blurb": "Extra thick exercise mat",
+   "price": "16.23",
+   "img": "images/fit-B0CRXCBY1Y.jpg",
+   "alt": "A purple rolled exercise mat on a white background."
+  },
+  {
+   "asin": "B0D9V6G2SZ",
+   "title": "Yoga Blocks 2 Pack Foam",
+   "blurb": "Two foam yoga blocks",
+   "price": "12.99",
+   "img": "images/fit-B0D9V6G2SZ.jpg",
+   "alt": "Two blue foam yoga blocks stacked on a white background."
+  },
+  {
+   "asin": "B0C9LQPCW9",
+   "title": "Yoga Stretching Strap with Loops",
+   "blurb": "Ten loops, non-slip",
+   "price": "5.99",
+   "img": "images/fit-B0C9LQPCW9.jpg",
+   "alt": "A green stretching strap with multiple loops laid out on a white background."
+  },
+  {
+   "asin": "B0BCFJMQ3B",
+   "title": "Women's Gym Duffle Bag with Shoe Compartment",
+   "blurb": "Duffle with shoe compartment",
+   "price": "15.29",
+   "img": "images/fit-B0BCFJMQ3B.jpg",
+   "alt": "A lavender duffle bag with front pockets on a white background."
+  },
+  {
+   "asin": "B0C58Q4FM1",
+   "title": "Weekender Duffle Bag for Women Gym",
+   "blurb": "Duffle with shoe compartment",
+   "price": "28.99",
+   "img": "images/fit-B0C58Q4FM1.jpg",
+   "alt": "A black quilted duffle bag with a matching toiletry bag on a white background."
+  },
+  {
+   "asin": "B0CRKQRM4Z",
+   "title": "Workout Journal for Women and Men",
+   "blurb": "Fitness log with guided pages",
+   "price": "7.99",
+   "img": "images/fit-B0CRKQRM4Z.jpg",
+   "alt": "A sage green workout journal with a spiral binding on a white background."
+  }
+ ],
+ "gal": [
+  {
+   "asin": "B08YWP5QRF",
+   "title": "Scratch Off Date Night Ideas for Couples",
+   "blurb": "Scratch off to pick the date",
+   "price": "16.95",
+   "img": "images/gal-B08YWP5QRF.jpg",
+   "alt": "A boxed set of scratch-off date night idea cards on a white background."
+  },
+  {
+   "asin": "B0BRNZ6FSW",
+   "title": "Scratch Off Date Ideas for Couples",
+   "blurb": "Scratch off your next date",
+   "price": "16.99",
+   "img": "images/gal-B0BRNZ6FSW.jpg",
+   "alt": "A boxed scratch-off date night idea set with a starry light backdrop on a white background."
+  },
+  {
+   "asin": "B0DNZG27NY",
+   "title": "Flower Jewelry Dish Ring Holder",
+   "blurb": "Purple glass flower dish",
+   "price": "8.99",
+   "img": "images/gal-B0DNZG27NY.jpg",
+   "alt": "A purple glass flower-shaped jewelry dish with a gold rim on a white background."
+  },
+  {
+   "asin": "B09JNRXJD6",
+   "title": "Rose Glass Tea Cup with Spoon",
+   "blurb": "Rose glass cup and spoon",
+   "price": "11.99",
+   "img": "images/gal-B09JNRXJD6.jpg",
+   "alt": "A clear glass cup with red enamel rose details, a gold handle and a matching spoon on a white background."
+  },
+  {
+   "asin": "B075P7R3VN",
+   "title": "Cute Cat Socks for Women",
+   "blurb": "Five pairs of cat crew socks",
+   "price": "12.99",
+   "img": "images/gal-B075P7R3VN.jpg",
+   "alt": "Five pairs of colorful cat-face crew socks on a white background."
+  },
+  {
+   "asin": "B07TYM4LMX",
+   "title": "Scented Candles Gift Set for Women",
+   "blurb": "Four scented soy candles",
+   "price": "19.99",
+   "img": "images/gal-B07TYM4LMX.jpg",
+   "alt": "A gift box of four colorful scented candle tins on a white background."
+  },
+  {
+   "asin": "B09VBVDWFL",
+   "title": "Lavender Soy Candle Gift for Women",
+   "blurb": "Lavender candle with a message",
+   "price": "12.98",
+   "img": "images/gal-B09VBVDWFL.jpg",
+   "alt": "A white glass jar candle with a gold lid and a printed message on a white background."
+  },
+  {
+   "asin": "B0CT87TT4T",
+   "title": "Funny Friendship Candle Gift for Women",
+   "blurb": "Funny candle with a message",
+   "price": "7.99",
+   "img": "images/gal-B0CT87TT4T.jpg",
+   "alt": "A white glass candle jar with a printed message and a rose gold lid on a white background."
+  },
+  {
+   "asin": "B0BBVXRZ3F",
+   "title": "Gift Candle for Best Friend",
+   "blurb": "A sweet message candle",
+   "price": "7.99",
+   "img": "images/gal-B0BBVXRZ3F.jpg",
+   "alt": "A white glass jar candle with a gold lid and a printed friendship message on a white background."
+  },
+  {
+   "asin": "B082YJ6NMN",
+   "title": "Gold Heart Necklace for Women",
+   "blurb": "Gold plated heart pendant",
+   "price": "13.95",
+   "img": "images/gal-B082YJ6NMN.jpg",
+   "alt": "A delicate gold heart pendant necklace on a white background."
+  },
+  {
+   "asin": "B0CQVF4RHM",
+   "title": "Preserved Rose Gift Box with Necklace",
+   "blurb": "Preserved purple rose and necklace",
+   "price": "35.98",
+   "img": "images/gal-B0CQVF4RHM.jpg",
+   "alt": "A purple preserved rose inside a gift box with a heart pendant necklace on a white background."
+  },
+  {
+   "asin": "B0CCFYRH46",
+   "title": "Preserved Red Rose Gift Box with Necklace",
+   "blurb": "Preserved rose with a necklace",
+   "price": "39.99",
+   "img": "images/gal-B0CCFYRH46.jpg",
+   "alt": "A preserved red rose in a black gift box with a heart pendant necklace on a white background."
+  }
+ ],
+ "cozy": [
+  {
+   "asin": "B0CSFJR66V",
+   "title": "Ribbed Fleece Throw Blanket Cream",
+   "blurb": "Cream fleece throw",
+   "price": "13.99",
+   "img": "images/cozy-B0CSFJR66V.jpg",
+   "alt": "A cream ribbed fleece throw blanket draped over a chair on a white background."
+  },
+  {
+   "asin": "B06ZZBVHJ3",
+   "title": "Soft Fleece Throw Blanket for Couch",
+   "blurb": "Large fleece throw",
+   "price": "9.99",
+   "img": "images/cozy-B06ZZBVHJ3.jpg",
+   "alt": "A dark green fleece throw blanket folded neatly on a white background."
+  },
+  {
+   "asin": "B0D1XJTV1N",
+   "title": "Bubble Faux Fur Throw Blanket 50x60",
+   "blurb": "Bubble faux fur in taupe",
+   "price": "35.99",
+   "img": "images/cozy-B0D1XJTV1N.jpg",
+   "alt": "A taupe bubble faux fur throw blanket draped over a beige sofa."
+  },
+  {
+   "asin": "B0DPLYNHK5",
+   "title": "Rust Throw Blanket Soft Fleece",
+   "blurb": "Textured fleece throw",
+   "price": "14.39",
+   "img": "images/cozy-B0DPLYNHK5.jpg",
+   "alt": "A rust orange textured throw blanket folded on a white background."
+  },
+  {
+   "asin": "B0BX92ZT75",
+   "title": "Wearable Blanket Hoodie Sherpa Fleece",
+   "blurb": "Oversized hoodie with a pocket",
+   "price": "22.94",
+   "img": "images/cozy-B0BX92ZT75.jpg",
+   "alt": "A dark grey oversized sherpa hoodie blanket on a white background."
+  },
+  {
+   "asin": "B0D14WQFZ9",
+   "title": "Sage Green Fleece Throw Blanket 50x60",
+   "blurb": "Textured fleece in sage green",
+   "price": "11.99",
+   "img": "images/cozy-B0D14WQFZ9.jpg",
+   "alt": "A sage green textured fleece throw blanket draped on a chair next to a small table."
+  },
+  {
+   "asin": "B0C1STVXW5",
+   "title": "Wearable Blanket Hoodie Sherpa",
+   "blurb": "Soft sherpa sweatshirt blanket",
+   "price": "19.99",
+   "img": "images/cozy-B0C1STVXW5.jpg",
+   "alt": "A woman wearing a navy oversized sherpa blanket hoodie on a white background."
+  },
+  {
+   "asin": "B0C98X5P5V",
+   "title": "Heated Throw Blanket Electric",
+   "blurb": "Electric blanket with controller",
+   "price": "32.99",
+   "img": "images/cozy-B0C98X5P5V.jpg",
+   "alt": "A cow print electric heated throw blanket with a hand controller on a white background."
+  },
+  {
+   "asin": "B08P8GXHLF",
+   "title": "Plaid Sherpa Fleece Throw Blanket 60x80",
+   "blurb": "Reversible sherpa throw",
+   "price": "26.99",
+   "img": "images/cozy-B08P8GXHLF.jpg",
+   "alt": "A blue and white buffalo plaid sherpa throw blanket folded on a white background."
+  },
+  {
+   "asin": "B07S74CGPV",
+   "title": "Waffle Fleece Throw Blanket for Couch",
+   "blurb": "Textured fleece blanket",
+   "price": "9.99",
+   "img": "images/cozy-B07S74CGPV.jpg",
+   "alt": "A blue waffle texture fleece blanket folded on a white background."
+  },
+  {
+   "asin": "B09838MXBJ",
+   "title": "Heated Throw Blanket 5 Heat Levels",
+   "blurb": "Electric throw with a controller",
+   "price": "29.99",
+   "img": "images/cozy-B09838MXBJ.jpg",
+   "alt": "A grey and white chevron heated throw blanket over a couch with a hand controller visible."
+  }
+ ],
+ "self": [
+  {
+   "asin": "B0FSQVBQDC",
+   "title": "3D Sleep Mask for Men and Women",
+   "blurb": "Contoured eye mask",
+   "price": "9.99",
+   "img": "images/self-B0FSQVBQDC.jpg",
+   "alt": "A man resting with a black contoured sleep mask beside the mask on a white background."
+  },
+  {
+   "asin": "B078HWZJWS",
+   "title": "Microfiber Hair Towel Wrap 2 Pack",
+   "blurb": "Hair towel wrap with a button",
+   "price": "9.98",
+   "img": "images/self-B078HWZJWS.jpg",
+   "alt": "Pink and beige microfiber hair towel wraps beside a smiling woman wearing one on a white background."
+  },
+  {
+   "asin": "B08S31RWBK",
+   "title": "Hair Towel Wrap 3 Pack for Women",
+   "blurb": "Microfiber wraps in three colors",
+   "price": "12.99",
+   "img": "images/self-B08S31RWBK.jpg",
+   "alt": "Three microfiber hair towel wraps in pink, grey and blue next to a smiling woman."
+  },
+  {
+   "asin": "B087JJ3M15",
+   "title": "Satin Pillowcase Set of 2 Queen",
+   "blurb": "Set of two satin pillowcases",
+   "price": "5.79",
+   "img": "images/self-B087JJ3M15.jpg",
+   "alt": "Two dark grey satin pillowcases stacked on a white background."
+  },
+  {
+   "asin": "B0G2T2J5C5",
+   "title": "Bath Pillow for Tub with Air Mesh",
+   "blurb": "Soft mesh bath pillow",
+   "price": "22.69",
+   "img": "images/self-B0G2T2J5C5.jpg",
+   "alt": "A grey mesh bath pillow with suction cups on a white background."
+  },
+  {
+   "asin": "B0DJDQ7P4C",
+   "title": "Bamboo Bathtub Tray Caddy",
+   "blurb": "Expandable bamboo tray",
+   "price": "29.97",
+   "img": "images/self-B0DJDQ7P4C.jpg",
+   "alt": "A bamboo bathtub tray holding a tablet, a candle and a drink on a white background."
+  },
+  {
+   "asin": "B0F9NXFRR6",
+   "title": "Floral Hardcover Journal for Women",
+   "blurb": "Floral hardcover with lined pages",
+   "price": "6.99",
+   "img": "images/self-B0F9NXFRR6.jpg",
+   "alt": "A hardcover journal with a colorful floral cover on a white background."
+  },
+  {
+   "asin": "B0B4BC97JT",
+   "title": "Gratitude Journal with Daily Prompts",
+   "blurb": "Guided gratitude journal",
+   "price": "8.99",
+   "img": "images/self-B0B4BC97JT.jpg",
+   "alt": "A cream gratitude journal on a white background."
+  },
+  {
+   "asin": "B07FPJHPX1",
+   "title": "Face Sheet Mask Set 12 Pack",
+   "blurb": "Twelve sheet masks, gift ready",
+   "price": "9.99",
+   "img": "images/self-B07FPJHPX1.jpg",
+   "alt": "A set of colorful sheet masks tied with a red ribbon on a white background."
+  },
+  {
+   "asin": "B0FWPGZKPQ",
+   "title": "Satin Scrunchies for Women 8 Pack",
+   "blurb": "Eight black satin scrunchies",
+   "price": "6.99",
+   "img": "images/self-B0FWPGZKPQ.jpg",
+   "alt": "A stack of black satin scrunchies on a white background."
+  },
+  {
+   "asin": "B0CJC226Q2",
+   "title": "Satin Scrunchies 16 Pack for Women",
+   "blurb": "Sixteen satin scrunchies",
+   "price": "7.99",
+   "img": "images/self-B0CJC226Q2.jpg",
+   "alt": "Sixteen assorted satin scrunchies in black, cream, pink and leopard on a white background."
+  }
+ ]
+}
