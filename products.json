@@ -95,6 +95,30 @@
    "price": "14.98",
    "img": "images/org-B07SYPLVTG.jpg",
    "alt": "A grey six-shelf hanging closet organizer with folded clothes on a white background."
+  },
+  {
+   "asin": "B0GLR6TYR9",
+   "title": "2027 Weekly and Monthly Planner",
+   "blurb": "Weekly and monthly pages in one book",
+   "price": "12.99",
+   "img": "images/org-B0GLR6TYR9.jpg",
+   "alt": "An open spiral weekly planner on a light blue desk next to a pair of clear glasses."
+  },
+  {
+   "asin": "B09ZV2TX28",
+   "title": "Closet Storage Bags with Lids 6 Pack",
+   "blurb": "Zip-top bags with clear windows",
+   "price": "15.99",
+   "img": "images/org-B09ZV2TX28.jpg",
+   "alt": "Six grey zip-top closet storage bags with clear windows, stacked and filled with folded clothes."
+  },
+  {
+   "asin": "B0711RQMNF",
+   "title": "Collapsible Fabric Storage Cubes 6 Pack",
+   "blurb": "Six beige cubes with handles",
+   "price": "15.14",
+   "img": "images/org-B0711RQMNF.jpg",
+   "alt": "Six beige fabric storage cubes with handles arranged in two rows on a light background."
   }
  ],
  "fit": [
@@ -193,6 +217,14 @@
    "price": "7.99",
    "img": "images/fit-B0CRKQRM4Z.jpg",
    "alt": "A sage green workout journal with a spiral binding on a white background."
+  },
+  {
+   "asin": "B0CTMKNWF7",
+   "title": "Foldable Workout Bench Adjustable",
+   "blurb": "A foldable bench with multiple angles",
+   "price": "72.99",
+   "img": "images/fit-B0CTMKNWF7.jpg",
+   "alt": "A red and black adjustable workout bench in a home gym space."
   }
  ],
  "gal": [
@@ -291,6 +323,30 @@
    "price": "39.99",
    "img": "images/gal-B0CCFYRH46.jpg",
    "alt": "A preserved red rose in a black gift box with a heart pendant necklace on a white background."
+  },
+  {
+   "asin": "B0CP22Y6HF",
+   "title": "LED Compact Mirror with Light",
+   "blurb": "A light-up pocket mirror, 1X and 3X",
+   "price": "8.99",
+   "img": "images/gal-B0CP22Y6HF.jpg",
+   "alt": "A pink foldable compact mirror with LED lights, shown closed and open."
+  },
+  {
+   "asin": "B01E4LWBLQ",
+   "title": "Couples Hand Casting Kit",
+   "blurb": "A hand molding kit for two",
+   "price": "32.99",
+   "img": "images/gal-B01E4LWBLQ.jpg",
+   "alt": "A white plaster cast of two holding hands on a wooden table."
+  },
+  {
+   "asin": "B0D817LX3Z",
+   "title": "Self-Care Gift Box for Her",
+   "blurb": "A ready-to-give spa gift box",
+   "price": "9.99",
+   "img": "images/gal-B0D817LX3Z.jpg",
+   "alt": "A pink spa gift box, greeting card, mug and bath bomb on a wooden table with two people."
   }
  ],
  "cozy": [
@@ -381,6 +437,29 @@
    "price": "29.99",
    "img": "images/cozy-B09838MXBJ.jpg",
    "alt": "A grey and white chevron heated throw blanket over a couch with a hand controller visible."
+  },
+  {
+   "asin": "B0CQX74QC3",
+   "title": "Neutral Leopard Throw Blanket 50x60",
+   "blurb": "A soft leopard-print knit throw",
+   "price": "26.99",
+   "img": "images/cozy-B0CQX74QC3.jpg",
+   "alt": "A beige and cream leopard-print throw blanket draped over a cream sofa."
+  },
+  {
+   "asin": "B09NVB368H",
+   "title": "Oversized Sherpa Hoodie Blanket",
+   "blurb": "A wearable sherpa hoodie blanket",
+   "price": "23.99",
+   "img": "images/cozy-B09NVB368H.jpg",
+   "alt": "A smiling woman standing with arms open in an oversized black hoodie blanket."
+  },
+  {
+   "asin": "B0CWD7PQ2D",
+   "title": "Chunky Knit Throw Blanket",
+   "blurb": "A thick chenille throw for the couch",
+   "img": "images/cozy-B0CWD7PQ2D.jpg",
+   "alt": "A smiling corgi wrapped in a sage green chunky knit throw."
   }
  ],
  "self": [
