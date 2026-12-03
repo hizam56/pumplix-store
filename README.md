@@ -14,7 +14,7 @@ The repo is ready: `index.html`, 58 product JPEGs in `images/`, and a GitHub Act
 
 No paid plan or card is required. The MotifPass landing repo on this account already uses GitHub Pages.
 
-- 68 products in five themes: New Year Organization (15), New Year Fitness (13), Galentine's (15), Cozy Blankets (14), Self-Care (11). Ten published Dec 2–3 playbook-batch pins were added. Three published playbook products were skipped because the pack image shows a device screen or hair/skin benefit claims.
+- 346 products in five themes, Cozy Blankets first: Cozy Blankets (82), New Year Organization (66), New Year Fitness (27), Galentine's (140), Self-Care (31). On 2026-12-03 the catalog was reconciled against all pins posted to @Pumplix12. New cards may include a secondary See the pin link. Existing cards were not edited.
 - Tracking IDs and the price on/off switch live in the `CONFIG` object at the top of `index.html`. All themes use `oakandhem-20` until the per-theme IDs (`oakandhem-org-20`, `oakandhem-fit-20`, `oakandhem-gal-20`, `oakandhem-cozy-20`, `oakandhem-self-20`) exist in Associates Central.
 - Images are the pack JPEGs in `images/`, not Amazon or Shopify CDNs.
 - The earlier Shopify homepage on pumplix.co was left as it was.
